@@ -1,0 +1,77 @@
+[
+  {
+    "id": "oncology",
+    "name": "Solid tumors (oncology)",
+    "blurb": "Survival endpoints giving way to molecular, pathologic, and response readouts."
+  },
+  {
+    "id": "hemonc",
+    "name": "Hematologic malignancies",
+    "blurb": "Survival giving way to molecular and measurable-residual-disease endpoints."
+  },
+  {
+    "id": "neuro",
+    "name": "Neuroscience",
+    "blurb": "Functional scales giving way to fluid, imaging, and milestone biomarkers."
+  },
+  {
+    "id": "immunology",
+    "name": "Immunology & inflammation",
+    "blurb": "Symptom endpoints deepening toward composite, endoscopic, and histologic targets."
+  },
+  {
+    "id": "derm",
+    "name": "Dermatology",
+    "blurb": "Severity indices, with the bar rising as therapies improve."
+  },
+  {
+    "id": "cardiometabolic",
+    "name": "Cardiometabolic",
+    "blurb": "The classic surrogate playground — HbA1c, LDL-C, blood pressure — plus new frontiers."
+  },
+  {
+    "id": "infectious",
+    "name": "Infectious disease",
+    "blurb": "Clinical progression giving way to virologic and microbiologic surrogates."
+  },
+  {
+    "id": "respiratory",
+    "name": "Respiratory",
+    "blurb": "Spirometry and event-rate endpoints, with a notable counter-case."
+  },
+  {
+    "id": "nephrology",
+    "name": "Nephrology",
+    "blurb": "Kidney-failure events giving way to eGFR slope and proteinuria."
+  },
+  {
+    "id": "ophthalmology",
+    "name": "Ophthalmology",
+    "blurb": "Vision endpoints plus anatomic and functional imaging surrogates."
+  },
+  {
+    "id": "hepgi",
+    "name": "Hepatology & GI",
+    "blurb": "Histologic and biochemical surrogates across liver and gut."
+  },
+  {
+    "id": "heme",
+    "name": "Benign hematology",
+    "blurb": "Event rates and biomarker responses across blood disorders."
+  },
+  {
+    "id": "raremetab",
+    "name": "Rare & metabolic",
+    "blurb": "Biomarker and functional surrogates in genetic and endocrine disease."
+  },
+  {
+    "id": "womens",
+    "name": "Women's health & endocrine",
+    "blurb": "Symptom and bleeding endpoints."
+  },
+  {
+    "id": "vaccines",
+    "name": "Vaccines & prevention",
+    "blurb": "Clinical efficacy giving way to immunobridging surrogates."
+  }
+]

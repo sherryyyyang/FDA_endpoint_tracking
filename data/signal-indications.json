@@ -1,0 +1,48 @@
+{
+  "ctdna-solid": [
+    "nsclc-neo",
+    "dfs-colon",
+    "pcr",
+    "melanoma-adj"
+  ],
+  "airecist": [],
+  "interim-os": [],
+  "dht": [],
+  "rdep": [],
+  "mrd-heme": [
+    "cll",
+    "aml",
+    "all"
+  ],
+  "ptau": [
+    "alz"
+  ],
+  "parkinson-biomarker": [
+    "parkinsons"
+  ],
+  "mash-ni": [
+    "mash"
+  ],
+  "lpa": [
+    "lpa"
+  ],
+  "egfr": [
+    "ckd",
+    "iga"
+  ],
+  "pbc-surrogate": [
+    "psc",
+    "pbc"
+  ],
+  "osteo-bmd": [
+    "osteo"
+  ],
+  "rare-dht": [
+    "dmd",
+    "sma"
+  ],
+  "nfl-neuro": [
+    "als",
+    "huntingtons"
+  ]
+}

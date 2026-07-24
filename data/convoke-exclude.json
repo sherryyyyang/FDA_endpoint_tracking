@@ -1,0 +1,9 @@
+{
+  "ctdna": "Cross-cutting — early-stage solid tumors generally, not one disease",
+  "tmb": "Cross-cutting — tissue-agnostic biomarker, spans all tumor types",
+  "msi": "Cross-cutting — tissue-agnostic biomarker, spans all tumor types",
+  "ntrk": "Cross-cutting — tissue-agnostic fusion, spans all tumor types",
+  "ret-agnostic": "Cross-cutting — tissue-agnostic fusion, spans all tumor types",
+  "braf-agnostic": "Cross-cutting — tissue-agnostic mutation, spans all tumor types",
+  "vaccine-titer": "Cross-cutting — immunobridging applies across vaccine programs"
+}

@@ -1,0 +1,618 @@
+{
+  "pcr": {
+    "per100k": 1200,
+    "genetic": false
+  },
+  "mfs": {
+    "per100k": 30,
+    "genetic": false
+  },
+  "mcrpc": {
+    "per100k": 15,
+    "genetic": false
+  },
+  "dfs-colon": {
+    "per100k": 430,
+    "genetic": false
+  },
+  "nsclc-neo": {
+    "per100k": 25,
+    "genetic": false
+  },
+  "melanoma-adj": {
+    "per100k": 60,
+    "genetic": false
+  },
+  "rcc-adj": {
+    "per100k": 25,
+    "genetic": false
+  },
+  "ovarian": {
+    "per100k": 70,
+    "genetic": false
+  },
+  "bladder-nmibc": {
+    "per100k": 150,
+    "genetic": false
+  },
+  "hcc": {
+    "per100k": 12,
+    "genetic": false
+  },
+  "gastric": {
+    "per100k": 25,
+    "genetic": false
+  },
+  "gbm": {
+    "per100k": 5,
+    "genetic": false
+  },
+  "neuroblastoma": {
+    "per100k": 1.5,
+    "genetic": false
+  },
+  "cholangio": {
+    "per100k": 3,
+    "genetic": false
+  },
+  "pancreatic": {
+    "per100k": 15,
+    "genetic": false
+  },
+  "mrd": {
+    "per100k": 50,
+    "genetic": false
+  },
+  "cml": {
+    "per100k": 25,
+    "genetic": false
+  },
+  "cll": {
+    "per100k": 60,
+    "genetic": false
+  },
+  "aml": {
+    "per100k": 8,
+    "genetic": false
+  },
+  "all": {
+    "per100k": 6,
+    "genetic": false
+  },
+  "dlbcl": {
+    "per100k": 40,
+    "genetic": false
+  },
+  "follicular": {
+    "per100k": 25,
+    "genetic": false
+  },
+  "hodgkin": {
+    "per100k": 30,
+    "genetic": false
+  },
+  "mf": {
+    "per100k": 5,
+    "genetic": false
+  },
+  "mds": {
+    "per100k": 20,
+    "genetic": false
+  },
+  "pv": {
+    "per100k": 22,
+    "genetic": false
+  },
+  "ctcl": {
+    "per100k": 5,
+    "genetic": false
+  },
+  "sysmasto": {
+    "per100k": 1.3,
+    "genetic": false
+  },
+  "alz": {
+    "per100k": 2100,
+    "genetic": false
+  },
+  "als": {
+    "per100k": 0.4,
+    "genetic": true
+  },
+  "ms": {
+    "per100k": 300,
+    "genetic": false
+  },
+  "sma": {
+    "per100k": 1,
+    "genetic": true
+  },
+  "dmd": {
+    "per100k": 1.5,
+    "genetic": true
+  },
+  "migraine": {
+    "per100k": 12000,
+    "genetic": false
+  },
+  "parkinsons": {
+    "per100k": 300,
+    "genetic": false
+  },
+  "huntingtons": {
+    "per100k": 5,
+    "genetic": true
+  },
+  "epilepsy": {
+    "per100k": 700,
+    "genetic": false
+  },
+  "mdd": {
+    "per100k": 8000,
+    "genetic": false
+  },
+  "schizophrenia": {
+    "per100k": 500,
+    "genetic": false
+  },
+  "fa": {
+    "per100k": 1.5,
+    "genetic": true
+  },
+  "mg": {
+    "per100k": 20,
+    "genetic": false
+  },
+  "nmosd": {
+    "per100k": 1.5,
+    "genetic": false
+  },
+  "narcolepsy": {
+    "per100k": 40,
+    "genetic": false
+  },
+  "ppd": {
+    "per100k": 150,
+    "genetic": false
+  },
+  "td": {
+    "per100k": 180,
+    "genetic": false
+  },
+  "dee": {
+    "per100k": 3,
+    "genetic": true
+  },
+  "cidp": {
+    "per100k": 3,
+    "genetic": false
+  },
+  "uc": {
+    "per100k": 300,
+    "genetic": false
+  },
+  "crohns": {
+    "per100k": 250,
+    "genetic": false
+  },
+  "ra": {
+    "per100k": 600,
+    "genetic": false
+  },
+  "lupus": {
+    "per100k": 100,
+    "genetic": false
+  },
+  "psa": {
+    "per100k": 250,
+    "genetic": false
+  },
+  "as": {
+    "per100k": 300,
+    "genetic": false
+  },
+  "ssc": {
+    "per100k": 25,
+    "genetic": false
+  },
+  "sjogrens": {
+    "per100k": 100,
+    "genetic": false
+  },
+  "gca": {
+    "per100k": 25,
+    "genetic": false
+  },
+  "myositis": {
+    "per100k": 10,
+    "genetic": false
+  },
+  "ln": {
+    "per100k": 30,
+    "genetic": false
+  },
+  "aav": {
+    "per100k": 20,
+    "genetic": false
+  },
+  "crswnp": {
+    "per100k": 900,
+    "genetic": false
+  },
+  "celiac": {
+    "per100k": 700,
+    "genetic": false
+  },
+  "psoriasis": {
+    "per100k": 2500,
+    "genetic": false
+  },
+  "atopic": {
+    "per100k": 7000,
+    "genetic": false
+  },
+  "hs": {
+    "per100k": 500,
+    "genetic": false
+  },
+  "vitiligo": {
+    "per100k": 800,
+    "genetic": false
+  },
+  "alopecia": {
+    "per100k": 300,
+    "genetic": false
+  },
+  "csu": {
+    "per100k": 500,
+    "genetic": false
+  },
+  "prurigo": {
+    "per100k": 70,
+    "genetic": false
+  },
+  "t2d": {
+    "per100k": 11500,
+    "genetic": false
+  },
+  "lipids": {
+    "per100k": 30000,
+    "genetic": false
+  },
+  "obesity": {
+    "per100k": 42000,
+    "genetic": false
+  },
+  "htn": {
+    "per100k": 48000,
+    "genetic": false
+  },
+  "gout": {
+    "per100k": 3900,
+    "genetic": false
+  },
+  "hf": {
+    "per100k": 2000,
+    "genetic": false
+  },
+  "afib": {
+    "per100k": 1500,
+    "genetic": false
+  },
+  "lpa": {
+    "per100k": 20000,
+    "genetic": false
+  },
+  "attr-cm": {
+    "per100k": 15,
+    "genetic": false
+  },
+  "hcm": {
+    "per100k": 100,
+    "genetic": false
+  },
+  "t1d": {
+    "per100k": 60,
+    "genetic": true
+  },
+  "htg": {
+    "per100k": 400,
+    "genetic": false
+  },
+  "hiv": {
+    "per100k": 400,
+    "genetic": false
+  },
+  "hcv": {
+    "per100k": 700,
+    "genetic": false
+  },
+  "hbv": {
+    "per100k": 250,
+    "genetic": false
+  },
+  "hdv": {
+    "per100k": 20,
+    "genetic": false
+  },
+  "influenza": {
+    "per100k": 9000,
+    "genetic": false
+  },
+  "covid": {
+    "per100k": 5000,
+    "genetic": false
+  },
+  "cdiff": {
+    "per100k": 150,
+    "genetic": false
+  },
+  "tb": {
+    "per100k": 3,
+    "genetic": false
+  },
+  "absssi": {
+    "per100k": 500,
+    "genetic": false
+  },
+  "sepsis": {
+    "per100k": 500,
+    "genetic": false
+  },
+  "asthma": {
+    "per100k": 8000,
+    "genetic": false
+  },
+  "cf": {
+    "per100k": 12,
+    "genetic": true
+  },
+  "ipf": {
+    "per100k": 20,
+    "genetic": false
+  },
+  "pah": {
+    "per100k": 6,
+    "genetic": false
+  },
+  "easthma": {
+    "per100k": 400,
+    "genetic": false
+  },
+  "cough": {
+    "per100k": 1000,
+    "genetic": false
+  },
+  "bronchiectasis": {
+    "per100k": 150,
+    "genetic": false
+  },
+  "ckd": {
+    "per100k": 14000,
+    "genetic": false
+  },
+  "iga": {
+    "per100k": 15,
+    "genetic": false
+  },
+  "adpkd": {
+    "per100k": 40,
+    "genetic": true
+  },
+  "fsgs": {
+    "per100k": 12,
+    "genetic": false
+  },
+  "c3g": {
+    "per100k": 0.5,
+    "genetic": false
+  },
+  "membranous": {
+    "per100k": 4,
+    "genetic": false
+  },
+  "anemia-ckd": {
+    "per100k": 3000,
+    "genetic": false
+  },
+  "amd": {
+    "per100k": 500,
+    "genetic": false
+  },
+  "ga": {
+    "per100k": 300,
+    "genetic": false
+  },
+  "dr": {
+    "per100k": 2600,
+    "genetic": false
+  },
+  "glaucoma": {
+    "per100k": 900,
+    "genetic": false
+  },
+  "dry-eye": {
+    "per100k": 5000,
+    "genetic": false
+  },
+  "ird": {
+    "per100k": 0.6,
+    "genetic": true
+  },
+  "nk": {
+    "per100k": 5,
+    "genetic": false
+  },
+  "mash": {
+    "per100k": 5000,
+    "genetic": false
+  },
+  "eoe": {
+    "per100k": 60,
+    "genetic": false
+  },
+  "pbc": {
+    "per100k": 12,
+    "genetic": false
+  },
+  "psc": {
+    "per100k": 6,
+    "genetic": false
+  },
+  "ibs": {
+    "per100k": 11000,
+    "genetic": false
+  },
+  "sbs": {
+    "per100k": 3,
+    "genetic": false
+  },
+  "hepatic-enceph": {
+    "per100k": 60,
+    "genetic": false
+  },
+  "hemophilia": {
+    "per100k": 6,
+    "genetic": true
+  },
+  "scd": {
+    "per100k": 30,
+    "genetic": true
+  },
+  "pnh": {
+    "per100k": 1.5,
+    "genetic": false
+  },
+  "thal": {
+    "per100k": 0.5,
+    "genetic": true
+  },
+  "itp": {
+    "per100k": 10,
+    "genetic": false
+  },
+  "ttp": {
+    "per100k": 0.4,
+    "genetic": false
+  },
+  "ahus": {
+    "per100k": 0.5,
+    "genetic": true
+  },
+  "hae": {
+    "per100k": 2,
+    "genetic": true
+  },
+  "aiha": {
+    "per100k": 2,
+    "genetic": false
+  },
+  "cad": {
+    "per100k": 1,
+    "genetic": false
+  },
+  "osteo": {
+    "per100k": 3000,
+    "genetic": false
+  },
+  "fabry": {
+    "per100k": 1,
+    "genetic": true
+  },
+  "pompe": {
+    "per100k": 1,
+    "genetic": true
+  },
+  "gaucher": {
+    "per100k": 1,
+    "genetic": true
+  },
+  "pku": {
+    "per100k": 5,
+    "genetic": true
+  },
+  "xlh": {
+    "per100k": 1.7,
+    "genetic": true
+  },
+  "acromegaly": {
+    "per100k": 6,
+    "genetic": false
+  },
+  "cushings": {
+    "per100k": 4,
+    "genetic": false
+  },
+  "hattr": {
+    "per100k": 0.5,
+    "genetic": true
+  },
+  "ph1": {
+    "per100k": 0.25,
+    "genetic": true
+  },
+  "achondro": {
+    "per100k": 3,
+    "genetic": true
+  },
+  "ted": {
+    "per100k": 16,
+    "genetic": false
+  },
+  "al-amyloid": {
+    "per100k": 8,
+    "genetic": false
+  },
+  "ucd": {
+    "per100k": 1.4,
+    "genetic": true
+  },
+  "a1at": {
+    "per100k": 30,
+    "genetic": true
+  },
+  "wilson": {
+    "per100k": 3,
+    "genetic": true
+  },
+  "pfic": {
+    "per100k": 1.5,
+    "genetic": true
+  },
+  "hpp": {
+    "per100k": 1,
+    "genetic": true
+  },
+  "cah": {
+    "per100k": 6,
+    "genetic": true
+  },
+  "ghd": {
+    "per100k": 15,
+    "genetic": false
+  },
+  "cystinosis": {
+    "per100k": 0.5,
+    "genetic": true
+  },
+  "endometriosis": {
+    "per100k": 2000,
+    "genetic": false
+  },
+  "fibroids": {
+    "per100k": 7000,
+    "genetic": false
+  },
+  "vms": {
+    "per100k": 5000,
+    "genetic": false
+  },
+  "rsv": {
+    "per100k": 3000,
+    "genetic": false
+  },
+  "cmv-tx": {
+    "per100k": 15,
+    "genetic": false
+  }
+}

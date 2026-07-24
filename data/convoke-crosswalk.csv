@@ -1,0 +1,162 @@
+atlas_id,atlas_area,atlas_name,convoke_name,convoke_entity_id,active_clinical_programs,phase3_plus,match,status,note,prevalence_per_100k,us_patients_est,genetic,rdep_eligible
+ctdna,oncology,Early-stage solid tumors,,,,,excluded,cross-cutting — excluded by design,"Cross-cutting — early-stage solid tumors generally, not one disease",,,,
+pcr,oncology,Neoadjuvant breast,Breast Cancer,11267437,400,86,broad,pulled,,1200.0,4020000,no,no
+tmb,oncology,Tissue-agnostic (TMB),,,,,excluded,cross-cutting — excluded by design,"Cross-cutting — tissue-agnostic biomarker, spans all tumor types",,,,
+msi,oncology,Tissue-agnostic (MSI-H/dMMR),,,,,excluded,cross-cutting — excluded by design,"Cross-cutting — tissue-agnostic biomarker, spans all tumor types",,,,
+ntrk,oncology,Tissue-agnostic (NTRK fusion),,,,,excluded,cross-cutting — excluded by design,"Cross-cutting — tissue-agnostic fusion, spans all tumor types",,,,
+mfs,oncology,Non-metastatic CRPC (prostate),Metastatic Castration-Resistant Prostate Cancer,366616,253,,broad,pulled,,30.0,100500,no,no
+mcrpc,oncology,Metastatic CRPC,Metastatic Castration-Resistant Prostate Cancer,366616,253,,exact,pulled,,15.0,50250,no,no
+dfs-colon,oncology,Adjuvant colon cancer,Colorectal Cancer,377433,623,,broad,pulled,,430.0,1440500,no,no
+nsclc-neo,oncology,Resectable NSCLC,Non-Small Cell Lung Cancer (NSCLC),375572,1028,,broad,pulled,,25.0,83750,no,no
+melanoma-adj,oncology,Adjuvant melanoma,Melanoma,367364,364,,broad,pulled,,60.0,201000,no,no
+rcc-adj,oncology,Adjuvant renal cell,Renal Cell Carcinoma,375813,218,,broad,pulled,,25.0,83750,no,no
+ovarian,oncology,Ovarian cancer,Ovarian Cancer,374953,587,,exact,pulled,,70.0,234500,no,no
+bladder-nmibc,oncology,BCG-unresponsive NMIBC,Non-Muscle Invasive Bladder Cancer (NMIBC),365005,56,,exact,pulled,,150.0,502500,no,no
+hcc,oncology,Hepatocellular carcinoma,Hepatocellular Carcinoma,366221,293,,exact,pulled,,12.0,40200,no,no
+gastric,oncology,Gastric / GEJ cancer,Gastric Cancer,373462,396,,exact,pulled,,25.0,83750,no,no
+gbm,oncology,Glioblastoma,Glioblastoma,11267456,138,,exact,pulled,,5.0,16750,no,no
+neuroblastoma,oncology,High-risk neuroblastoma,Neuroblastoma,11267280,40,,broad,pulled,,1.5,5025,no,no
+mrd,hemonc,Multiple myeloma,Multiple Myeloma,377523,271,,exact,pulled,,50.0,167500,no,no
+cml,hemonc,Chronic myeloid leukemia,Chronic Myelogenous Leukemia (CML),377259,41,,exact,pulled,,25.0,83750,no,no
+cll,hemonc,Chronic lymphocytic leukemia,Chronic Lymphocytic Leukemia (CLL),373433,141,,exact,pulled,,60.0,201000,no,no
+aml,hemonc,Acute myeloid leukemia,Acute Myeloid Leukemia (AML),377395,258,,exact,pulled,,8.0,26800,no,no
+all,hemonc,Acute lymphoblastic leukemia,Acute Lymphoblastic Leukemia (ALL),377642,87,,exact,pulled,,6.0,20100,no,no
+dlbcl,hemonc,Diffuse large B-cell lymphoma,Diffuse Large B-Cell Lymphoma,368870,205,,exact,pulled,,40.0,134000,no,no
+follicular,hemonc,Follicular lymphoma,Follicular Lymphoma,368961,138,,exact,pulled,,25.0,83750,no,no
+hodgkin,hemonc,Hodgkin lymphoma,Hodgkin Lymphoma,11274685,32,,exact,pulled,,30.0,100500,no,no
+mf,hemonc,Myelofibrosis,Myelofibrosis,368232,63,,exact,pulled,,5.0,16750,no,no
+mds,hemonc,Myelodysplastic syndromes,Myelodysplastic Syndrome (MDS),11267444,169,,exact,pulled,,20.0,67000,no,no
+alz,neuro,Alzheimer's disease,Alzheimer's Disease,1153,163,,exact,pulled,,2100.0,7035000,no,no
+als,neuro,ALS (SOD1),Amyotrophic Lateral Sclerosis (ALS),375333,73,,broad,pulled,,0.4,1340,yes,no
+ms,neuro,Multiple sclerosis,Multiple Sclerosis,374945,172,,exact,pulled,,300.0,1005000,no,no
+sma,neuro,Spinal muscular atrophy,Spinal Muscular Atrophy,374011,20,,exact,pulled,,1.0,3350,yes,no
+dmd,neuro,Duchenne muscular dystrophy,Duchenne Muscular Dystrophy,373832,43,,exact,pulled,,1.5,5025,yes,no
+migraine,neuro,Migraine prevention,Migraine,376612,53,,broad,pulled,,12000.0,40200000,no,no
+parkinsons,neuro,Parkinson's disease,Parkinson's Disease,366660,113,,exact,pulled,,300.0,1005000,no,no
+huntingtons,neuro,Huntington's disease,Huntington's Disease,374112,21,,exact,pulled,,5.0,16750,yes,no
+epilepsy,neuro,Focal epilepsy,Focal Epilepsy,,,,pending,pending pull,"resolution trap: 'Focal Epilepsy' matched 'Partial motor epilepsy' (conf 0.864, total 1) - unreliable, left pending",700.0,2345000,no,no
+mdd,neuro,Major depressive disorder,Major Depressive Disorder,368168,119,,exact,pulled,,8000.0,26800000,no,no
+schizophrenia,neuro,Schizophrenia,Schizophrenia,376241,77,,exact,pulled,,500.0,1675000,no,no
+fa,neuro,Friedreich's ataxia,Friedreich Ataxia,374077,8,,exact,pulled,,1.5,5025,yes,no
+mg,neuro,Myasthenia gravis,Myasthenia Gravis,11267308,65,,exact,pulled,,20.0,67000,no,no
+nmosd,neuro,Neuromyelitis optica (NMOSD),Neuromyelitis Optica Spectrum Disorder,367096,18,,exact,pulled,,1.5,5025,no,no
+narcolepsy,neuro,Narcolepsy,Narcolepsy,377362,23,,exact,pulled,,40.0,134000,no,no
+ppd,neuro,Postpartum depression,Postpartum Depression,377509,8,,exact,pulled,,150.0,502500,no,no
+td,neuro,Tardive dyskinesia,Tardive Dyskinesia,377612,5,,exact,pulled,,180.0,603000,no,no
+uc,immunology,Ulcerative colitis,Ulcerative Colitis,377269,113,,exact,pulled,,300.0,1005000,no,no
+crohns,immunology,Crohn's disease,Crohn's Disease,377323,83,,exact,pulled,,250.0,837500,no,no
+ra,immunology,Rheumatoid arthritis,Rheumatoid Arthritis,376856,154,,exact,pulled,,600.0,2010000,no,no
+lupus,immunology,Systemic lupus erythematosus,Systemic Lupus Erythematosus,377382,167,,exact,pulled,,100.0,335000,no,no
+psa,immunology,Psoriatic arthritis,Psoriatic Arthritis,377368,41,,exact,pulled,,250.0,837500,no,no
+as,immunology,Axial spondyloarthritis,Axial Spondyloarthritis,15200975,7,,exact,pulled,,300.0,1005000,no,no
+ssc,immunology,Systemic sclerosis,Systemic Sclerosis,,,,pending,pending pull,,25.0,83750,no,no
+sjogrens,immunology,Sjögren's disease,Sjogren's Syndrome,,,,pending,pending pull,,100.0,335000,no,no
+gca,immunology,Giant cell arteritis,Giant Cell Arteritis,,,,pending,pending pull,,25.0,83750,no,no
+myositis,immunology,Dermatomyositis / myositis,Dermatomyositis,,,,pending,pending pull,,10.0,33500,no,no
+ln,immunology,Lupus nephritis,Lupus Nephritis,,,,pending,pending pull,,30.0,100500,no,no
+psoriasis,derm,Plaque psoriasis,Plaque Psoriasis,,,,pending,pending pull,,2500.0,8375000,no,no
+atopic,derm,Atopic dermatitis,Atopic Dermatitis,,,,pending,pending pull,,7000.0,23450000,no,no
+hs,derm,Hidradenitis suppurativa,Hidradenitis Suppurativa,,,,pending,pending pull,,500.0,1675000,no,no
+vitiligo,derm,Vitiligo,Vitiligo,,,,pending,pending pull,,800.0,2680000,no,no
+alopecia,derm,Alopecia areata,Alopecia Areata,,,,pending,pending pull,,300.0,1005000,no,no
+csu,derm,Chronic spontaneous urticaria,Chronic Spontaneous Urticaria,,,,pending,pending pull,,500.0,1675000,no,no
+prurigo,derm,Prurigo nodularis,Prurigo Nodularis,,,,pending,pending pull,,70.0,234500,no,no
+t2d,cardiometabolic,Type 2 diabetes,Type 2 Diabetes Mellitus,,,,pending,pending pull,,11500.0,38525000,no,no
+lipids,cardiometabolic,Dyslipidemia,Dyslipidemia,,,,pending,pending pull,,30000.0,100500000,no,no
+obesity,cardiometabolic,Obesity,Obesity,,,,pending,pending pull,,42000.0,140700000,no,no
+htn,cardiometabolic,Hypertension,Hypertension,,,,pending,pending pull,,48000.0,160800000,no,no
+gout,cardiometabolic,Gout,Gout,,,,pending,pending pull,,3900.0,13065000,no,no
+hf,cardiometabolic,Heart failure,Heart Failure,,,,pending,pending pull,,2000.0,6700000,no,no
+afib,cardiometabolic,Atrial fibrillation,Atrial Fibrillation,,,,pending,pending pull,,1500.0,5025000,no,no
+lpa,cardiometabolic,Elevated Lp(a),Hyperlipoproteinemia,,,,pending,pending pull,,20000.0,67000000,no,no
+attr-cm,cardiometabolic,ATTR cardiomyopathy,Transthyretin Amyloid Cardiomyopathy,,,,pending,pending pull,,15.0,50250,no,no
+hcm,cardiometabolic,Obstructive HCM,Hypertrophic Cardiomyopathy,,,,pending,pending pull,,100.0,335000,no,no
+t1d,cardiometabolic,Type 1 diabetes (onset delay),Type 1 Diabetes Mellitus,,,,pending,pending pull,,60.0,201000,yes,no
+htg,cardiometabolic,Severe hypertriglyceridemia,Hypertriglyceridemia,,,,pending,pending pull,,400.0,1340000,no,no
+hiv,infectious,HIV,HIV Infection,,,,pending,pending pull,,400.0,1340000,no,no
+hcv,infectious,Hepatitis C,Hepatitis C,,,,pending,pending pull,,700.0,2345000,no,no
+hbv,infectious,Hepatitis B,Hepatitis B,,,,pending,pending pull,,250.0,837500,no,no
+hdv,infectious,Hepatitis D,Hepatitis D,,,,pending,pending pull,,20.0,67000,no,no
+influenza,infectious,Influenza,Influenza,,,,pending,pending pull,,9000.0,30150000,no,no
+covid,infectious,COVID-19,COVID-19,,,,pending,pending pull,,5000.0,16750000,no,no
+cdiff,infectious,C. difficile infection,Clostridioides difficile Infection,,,,pending,pending pull,,150.0,502500,no,no
+tb,infectious,Tuberculosis,Tuberculosis,,,,pending,pending pull,,3.0,10050,no,no
+absssi,infectious,Acute bacterial skin infection,Acute Bacterial Skin and Skin Structure Infection,,,,pending,pending pull,,500.0,1675000,no,no
+asthma,respiratory,Asthma & COPD,Asthma,,,,pending,pending pull,,8000.0,26800000,no,no
+cf,respiratory,Cystic fibrosis,Cystic Fibrosis,374632,54,,exact,pulled,,12.0,40200,yes,no
+ipf,respiratory,Idiopathic pulmonary fibrosis,Idiopathic Pulmonary Fibrosis,,,,pending,pending pull,,20.0,67000,no,no
+pah,respiratory,Pulmonary arterial hypertension,Pulmonary Arterial Hypertension,15185386,61,,exact,pulled,,6.0,20100,no,no
+easthma,respiratory,Severe eosinophilic asthma,Eosinophilic Asthma,,,,pending,pending pull,,400.0,1340000,no,no
+cough,respiratory,Refractory chronic cough,Chronic Cough,,,,pending,pending pull,,1000.0,3350000,no,no
+bronchiectasis,respiratory,Bronchiectasis,Bronchiectasis,,,,pending,pending pull,,150.0,502500,no,no
+ckd,nephrology,Chronic kidney disease,Chronic Kidney Disease,,,,pending,pending pull,,14000.0,46900000,no,no
+iga,nephrology,IgA nephropathy,IgA Nephropathy,,,,pending,pending pull,,15.0,50250,no,no
+adpkd,nephrology,Polycystic kidney disease (ADPKD),Autosomal Dominant Polycystic Kidney Disease,,,,pending,pending pull,,40.0,134000,yes,no
+fsgs,nephrology,Focal segmental glomerulosclerosis,Focal Segmental Glomerulosclerosis,,,,pending,pending pull,,12.0,40200,no,no
+c3g,nephrology,C3 glomerulopathy,C3 Glomerulopathy,,,,pending,pending pull,,0.5,1675,no,no
+amd,ophthalmology,Wet AMD & DME,Neovascular Age-Related Macular Degeneration,,,,pending,pending pull,,500.0,1675000,no,no
+ga,ophthalmology,Geographic atrophy (dry AMD),Geographic Atrophy,,,,pending,pending pull,,300.0,1005000,no,no
+dr,ophthalmology,Diabetic retinopathy,Diabetic Retinopathy,,,,pending,pending pull,,2600.0,8710000,no,no
+glaucoma,ophthalmology,Glaucoma,Glaucoma,,,,pending,pending pull,,900.0,3015000,no,no
+dry-eye,ophthalmology,Dry eye disease,Dry Eye Disease,,,,pending,pending pull,,5000.0,16750000,no,no
+ird,ophthalmology,Inherited retinal dystrophy (RPE65),Retinitis Pigmentosa,,,,pending,pending pull,,0.6,2010,yes,no
+mash,hepgi,MASH (NASH),Metabolic Dysfunction-Associated Steatohepatitis,,,,pending,pending pull,,5000.0,16750000,no,no
+eoe,hepgi,Eosinophilic esophagitis,Eosinophilic Esophagitis,,,,pending,pending pull,,60.0,201000,no,no
+pbc,hepgi,Primary biliary cholangitis,Primary Biliary Cholangitis,,,,pending,pending pull,,12.0,40200,no,no
+psc,hepgi,Primary sclerosing cholangitis,Primary Sclerosing Cholangitis,369514,12,,exact,pulled,,6.0,20100,no,no
+ibs,hepgi,Irritable bowel syndrome,Irritable Bowel Syndrome,,,,pending,pending pull,,11000.0,36850000,no,no
+sbs,hepgi,Short bowel syndrome,Short Bowel Syndrome,,,,pending,pending pull,,3.0,10050,no,no
+hemophilia,heme,Hemophilia,Hemophilia A,,,,pending,pending pull,,6.0,20100,yes,no
+scd,heme,Sickle cell disease,Sickle Cell Disease,,,,pending,pending pull,,30.0,100500,yes,no
+pnh,heme,Paroxysmal nocturnal hemoglobinuria,Paroxysmal Nocturnal Hemoglobinuria,,,,pending,pending pull,,1.5,5025,no,no
+thal,heme,Beta-thalassemia,Beta-Thalassemia,,,,pending,pending pull,,0.5,1675,yes,no
+itp,heme,Immune thrombocytopenia,Immune Thrombocytopenia,,,,pending,pending pull,,10.0,33500,no,no
+ttp,heme,Thrombotic thrombocytopenic purpura,Thrombotic Thrombocytopenic Purpura,,,,pending,pending pull,,0.4,1340,no,no
+ahus,heme,Atypical HUS,Atypical Hemolytic Uremic Syndrome,,,,pending,pending pull,,0.5,1675,yes,no
+hae,heme,Hereditary angioedema,Hereditary Angioedema,,,,pending,pending pull,,2.0,6700,yes,no
+aiha,heme,Warm autoimmune hemolytic anemia,Autoimmune Hemolytic Anemia,,,,pending,pending pull,,2.0,6700,no,no
+osteo,raremetab,Osteoporosis,Osteoporosis,,,,pending,pending pull,,3000.0,10050000,no,no
+fabry,raremetab,Fabry disease,Fabry Disease,,,,pending,pending pull,,1.0,3350,yes,no
+pompe,raremetab,Pompe disease,Pompe Disease,,,,pending,pending pull,,1.0,3350,yes,no
+gaucher,raremetab,Gaucher disease,Gaucher Disease,,,,pending,pending pull,,1.0,3350,yes,no
+pku,raremetab,Phenylketonuria,Phenylketonuria,,,,pending,pending pull,,5.0,16750,yes,no
+xlh,raremetab,X-linked hypophosphatemia,X-Linked Hypophosphatemia,,,,pending,pending pull,,1.7,5695,yes,no
+acromegaly,raremetab,Acromegaly,Acromegaly,,,,pending,pending pull,,6.0,20100,no,no
+cushings,raremetab,Cushing's syndrome,Cushing's Syndrome,,,,pending,pending pull,,4.0,13400,no,no
+hattr,raremetab,hATTR polyneuropathy,Hereditary Transthyretin Amyloidosis,,,,pending,pending pull,,0.5,1675,yes,no
+endometriosis,womens,Endometriosis,Endometriosis,,,,pending,pending pull,,2000.0,6700000,no,no
+fibroids,womens,Uterine fibroids,Uterine Fibroids,,,,pending,pending pull,,7000.0,23450000,no,no
+vms,womens,Menopausal vasomotor symptoms,Vasomotor Symptoms,,,,pending,pending pull,,5000.0,16750000,no,no
+vaccine-titer,vaccines,Vaccines (general),,,,,excluded,cross-cutting — excluded by design,Cross-cutting — immunobridging applies across vaccine programs,,,,
+rsv,vaccines,RSV prevention,Respiratory Syncytial Virus Infection,,,,pending,pending pull,,3000.0,10050000,no,no
+cmv-tx,vaccines,CMV in transplant,Cytomegalovirus Infection,,,,pending,pending pull,,15.0,50250,no,no
+ph1,raremetab,Primary hyperoxaluria type 1,Primary Hyperoxaluria Type 1,,,,pending,pending pull,,0.25,838,yes,yes
+achondro,raremetab,Achondroplasia,Achondroplasia,,,,pending,pending pull,,3.0,10050,yes,no
+ted,raremetab,Thyroid eye disease,Thyroid Eye Disease,,,,pending,pending pull,,16.0,53600,no,no
+al-amyloid,raremetab,AL amyloidosis,AL Amyloidosis,,,,pending,pending pull,,8.0,26800,no,no
+ucd,raremetab,Urea cycle disorders,Urea Cycle Disorder,,,,pending,pending pull,,1.4,4690,yes,no
+a1at,raremetab,Alpha-1 antitrypsin deficiency,Alpha-1 Antitrypsin Deficiency,,,,pending,pending pull,,30.0,100500,yes,no
+wilson,raremetab,Wilson disease,Wilson Disease,,,,pending,pending pull,,3.0,10050,yes,no
+pfic,raremetab,PFIC & Alagille cholestasis,Progressive Familial Intrahepatic Cholestasis,,,,pending,pending pull,,1.5,5025,yes,no
+hpp,raremetab,Hypophosphatasia,Hypophosphatasia,,,,pending,pending pull,,1.0,3350,yes,no
+cah,raremetab,Congenital adrenal hyperplasia,Congenital Adrenal Hyperplasia,,,,pending,pending pull,,6.0,20100,yes,no
+ghd,raremetab,Growth hormone deficiency,Growth Hormone Deficiency,,,,pending,pending pull,,15.0,50250,no,no
+cystinosis,raremetab,Cystinosis,Cystinosis,,,,pending,pending pull,,0.5,1675,yes,no
+ret-agnostic,oncology,Tissue-agnostic (RET fusion),,,,,excluded,cross-cutting — excluded by design,"Cross-cutting — tissue-agnostic fusion, spans all tumor types",,,,
+braf-agnostic,oncology,Tissue-agnostic (BRAF V600E),,,,,excluded,cross-cutting — excluded by design,"Cross-cutting — tissue-agnostic mutation, spans all tumor types",,,,
+cholangio,oncology,Cholangiocarcinoma,Cholangiocarcinoma,15185419,139,,exact,pulled,,3.0,10050,no,no
+pancreatic,oncology,Pancreatic cancer,Pancreatic Cancer,375408,524,,exact,pulled,,15.0,50250,no,no
+pv,hemonc,Polycythemia vera,Polycythemia Vera,377365,24,,exact,pulled,,22.0,73700,no,no
+ctcl,hemonc,Cutaneous T-cell lymphoma,Cutaneous T-Cell Lymphoma (CTCL),367117,40,,exact,pulled,,5.0,16750,no,no
+sysmasto,hemonc,Systemic mastocytosis,Systemic Mastocytosis,11262977,8,,exact,pulled,,1.3,4355,no,no
+aav,immunology,ANCA-associated vasculitis,ANCA-Associated Vasculitis,,,,pending,pending pull,,20.0,67000,no,no
+crswnp,immunology,Chronic rhinosinusitis w/ nasal polyps,Chronic Rhinosinusitis with Nasal Polyps,,,,pending,pending pull,,900.0,3015000,no,no
+celiac,immunology,Celiac disease,Celiac Disease,,,,pending,pending pull,,700.0,2345000,no,no
+dee,neuro,Dravet / Lennox-Gastaut,Dravet Syndrome,,,,pending,pending pull,,3.0,10050,yes,no
+cidp,neuro,CIDP,Chronic Inflammatory Demyelinating Polyneuropathy,,,,pending,pending pull,,3.0,10050,no,no
+membranous,nephrology,Membranous nephropathy,Membranous Nephropathy,,,,pending,pending pull,,4.0,13400,no,no
+anemia-ckd,nephrology,Anemia of CKD,Anemia of Chronic Kidney Disease,,,,pending,pending pull,,3000.0,10050000,no,no
+cad,heme,Cold agglutinin disease,Cold Agglutinin Disease,,,,pending,pending pull,,1.0,3350,no,no
+nk,ophthalmology,Neurotrophic keratitis,Neurotrophic Keratitis,,,,pending,pending pull,,5.0,16750,no,no
+sepsis,infectious,Sepsis,Sepsis,,,,pending,pending pull,,500.0,1675000,no,no
+hepatic-enceph,hepgi,Hepatic encephalopathy,Hepatic Encephalopathy,,,,pending,pending pull,,60.0,201000,no,no

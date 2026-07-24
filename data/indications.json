@@ -1,0 +1,4341 @@
+[
+  {
+    "id": "ctdna",
+    "area": "oncology",
+    "name": "Early-stage solid tumors",
+    "old": "DFS / OS",
+    "neu": "ctDNA",
+    "etype": "Circulating tumor DNA",
+    "consortium": {
+      "name": "Friends of Cancer Research — ctMoniTR",
+      "year": "2021.8",
+      "artifact": "Early-endpoint white paper + pooled NSCLC analysis"
+    },
+    "fda": {
+      "instrument": "Final guidance",
+      "label": "ctDNA for curative-intent solid tumor development",
+      "year": 2024.9
+    },
+    "later": {
+      "label": "Draft guidance issued",
+      "year": 2022.4,
+      "before": true
+    },
+    "lead": "≈3 yr",
+    "leadNum": 3.1,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "A blood-based early marker lets curative-intent trials read signal before survival matures.",
+    "note": "FDA still requires patient- and trial-level meta-analyses versus survival before ctDNA anchors approvals.",
+    "scout": [
+      "Liquid-biopsy / ctDNA diagnostics platforms",
+      "Adjuvant solid-tumor developers using ctDNA MRD",
+      "CROs building ctDNA endpoint capability"
+    ],
+    "cites": [
+      {
+        "t": "Final guidance — Federal Register",
+        "u": "https://www.federalregister.gov/documents/2024/11/29/2024-28033/use-of-circulating-tumor-deoxyribonucleic-acid-for-curative-intent-solid-tumor-drug-development"
+      },
+      {
+        "t": "ctMoniTR (Friends of Cancer Research)",
+        "u": "https://friendsofcancerresearch.org/ctdna/"
+      }
+    ]
+  },
+  {
+    "id": "pcr",
+    "area": "oncology",
+    "name": "Neoadjuvant breast",
+    "old": "EFS / OS",
+    "neu": "pCR",
+    "etype": "Pathologic complete response",
+    "consortium": {
+      "name": "FDA-convened CTNeoBC working group",
+      "year": "2012.0",
+      "artifact": "Collaborative pooled analysis (Cortazar)"
+    },
+    "fda": {
+      "instrument": "First pCR-based approval (pertuzumab)",
+      "label": "Accelerated approval in high-risk early breast cancer",
+      "year": 2013.7
+    },
+    "later": {
+      "label": "Final guidance on pCR endpoint",
+      "year": 2014.8
+    },
+    "lead": "≈2 yr",
+    "leadNum": 1.7,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Tumor response at surgery reads out in months versus years of EFS/OS follow-up.",
+    "note": "The CTNeoBC pooled analysis could not validate pCR as a trial-level surrogate; FDA accepted it anyway for high-risk populations.",
+    "cites": [
+      {
+        "t": "pCR guidance — Federal Register (2014)",
+        "u": "https://www.federalregister.gov/documents/2014/10/07/2014-23845/pathological-complete-response-in-neoadjuvant-treatment-of-high-risk-early-stage-breast-cancer-use"
+      }
+    ]
+  },
+  {
+    "id": "tmb",
+    "area": "oncology",
+    "name": "Tissue-agnostic (TMB)",
+    "old": "Histology, RCT",
+    "neu": "TMB-high + ORR",
+    "etype": "Genomic biomarker + single-arm",
+    "consortium": {
+      "name": "Friends of Cancer Research — TMB Harmonization",
+      "year": "2018.0",
+      "artifact": "Cross-panel harmonization + 10 mut/Mb cutoff"
+    },
+    "fda": {
+      "instrument": "Accelerated approval (pembrolizumab)",
+      "label": "TMB-high, tissue-agnostic, single-arm ORR",
+      "year": 2020.5
+    },
+    "later": null,
+    "lead": "≈2 yr",
+    "leadNum": 2.5,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 4,
+      "dir": "ease"
+    },
+    "why": "Stacks three easings: genomic enrichment, response-rate efficacy, and single-arm design.",
+    "note": "The 10 mut/Mb cutoff is a cross-assay consensus, not a biologically optimal threshold; confirmatory study required.",
+    "cites": [
+      {
+        "t": "FDA approval summary (AACR)",
+        "u": "https://aacrjournals.org/clincancerres/article/27/17/4685/671619/FDA-Approval-Summary-Pembrolizumab-for-the"
+      }
+    ]
+  },
+  {
+    "id": "msi",
+    "area": "oncology",
+    "name": "Tissue-agnostic (MSI-H/dMMR)",
+    "old": "Histology-based",
+    "neu": "ORR (biomarker-defined)",
+    "etype": "Genomic biomarker",
+    "consortium": {
+      "name": "Mismatch-repair / immunotherapy evidence",
+      "year": 2016
+    },
+    "fda": {
+      "instrument": "First tissue-agnostic approval (pembrolizumab)",
+      "label": "MSI-H/dMMR across tumor types on ORR",
+      "year": 2017.4
+    },
+    "lead": "≈1 yr",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 4,
+      "dir": "ease"
+    },
+    "why": "A genomic marker defined the population across histologies, enabling a single basket approval.",
+    "note": "The first-ever tissue-agnostic cancer approval; opened the mechanism for TMB and NTRK to follow."
+  },
+  {
+    "id": "ntrk",
+    "area": "oncology",
+    "name": "Tissue-agnostic (NTRK fusion)",
+    "old": "Histology-based",
+    "neu": "ORR (fusion-defined)",
+    "etype": "Genomic biomarker",
+    "consortium": {
+      "name": "NTRK-fusion basket evidence",
+      "year": 2017
+    },
+    "fda": {
+      "instrument": "Tissue-agnostic approval (larotrectinib)",
+      "label": "NTRK fusion-positive tumors on durable ORR",
+      "year": 2018.9
+    },
+    "lead": "≈1 yr",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 4,
+      "dir": "ease"
+    },
+    "why": "A rare fusion defined a pan-tumor population treatable on response rate in small single-arm cohorts."
+  },
+  {
+    "id": "mfs",
+    "area": "oncology",
+    "name": "Non-metastatic CRPC (prostate)",
+    "old": "Overall survival",
+    "neu": "Metastasis-free survival",
+    "etype": "Time-to-event surrogate",
+    "consortium": {
+      "name": "ICECaP collaboration",
+      "year": "2015",
+      "artifact": "Intermediate clinical endpoints in prostate cancer"
+    },
+    "fda": {
+      "instrument": "Approvals (apalutamide, enzalutamide, darolutamide)",
+      "label": "MFS accepted as registrational endpoint",
+      "year": 2018.1
+    },
+    "lead": "≈3 yr",
+    "leadNum": 3,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "MFS reads out years before OS in non-metastatic disease.",
+    "scout": [
+      "Prostate-cancer developers with earlier-disease programs",
+      "PSMA imaging and diagnostics vendors"
+    ]
+  },
+  {
+    "id": "mcrpc",
+    "area": "oncology",
+    "name": "Metastatic CRPC",
+    "old": "Overall survival",
+    "neu": "rPFS (+ PSA response)",
+    "etype": "Radiographic surrogate",
+    "consortium": {
+      "name": "PCWG radiographic-progression criteria",
+      "year": 2008
+    },
+    "fda": {
+      "instrument": "Registrational endpoint",
+      "label": "rPFS with OS support",
+      "year": 2011
+    },
+    "lead": "established",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Radiographic progression-free survival gives an earlier read than survival in metastatic disease."
+  },
+  {
+    "id": "dfs-colon",
+    "area": "oncology",
+    "name": "Adjuvant colon cancer",
+    "old": "Overall survival",
+    "neu": "3-year disease-free survival",
+    "etype": "Time-to-event surrogate",
+    "consortium": {
+      "name": "ACCENT database collaboration",
+      "year": "2005",
+      "artifact": "Pooled adjuvant-trial surrogacy analyses"
+    },
+    "fda": {
+      "instrument": "Endpoint accepted for adjuvant approvals",
+      "label": "3-yr DFS as surrogate for OS",
+      "year": 2007
+    },
+    "lead": "≈2 yr",
+    "leadNum": 2,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Three-year DFS predicts long-term survival, cutting years off adjuvant follow-up."
+  },
+  {
+    "id": "nsclc-neo",
+    "area": "oncology",
+    "name": "Resectable NSCLC",
+    "old": "Overall survival",
+    "neu": "pCR / MPR + EFS",
+    "etype": "Pathologic + event surrogate",
+    "consortium": {
+      "name": "Neoadjuvant lung pathologic-response evidence",
+      "year": 2020
+    },
+    "fda": {
+      "instrument": "Perioperative approvals",
+      "label": "pCR/MPR and EFS in resectable disease",
+      "year": 2022
+    },
+    "lead": "≈2 yr",
+    "leadNum": 2,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Pathologic response and event-free survival read out well before overall survival in early lung cancer."
+  },
+  {
+    "id": "melanoma-adj",
+    "area": "oncology",
+    "name": "Adjuvant melanoma",
+    "old": "Overall survival",
+    "neu": "Recurrence-free survival",
+    "etype": "Time-to-event surrogate",
+    "consortium": {
+      "name": "Adjuvant-melanoma endpoint evidence",
+      "year": 2016
+    },
+    "fda": {
+      "instrument": "Adjuvant approvals",
+      "label": "RFS as registrational endpoint",
+      "year": 2017.5
+    },
+    "lead": "established",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "RFS gives an earlier read than survival in resected high-risk melanoma."
+  },
+  {
+    "id": "rcc-adj",
+    "area": "oncology",
+    "name": "Adjuvant renal cell",
+    "old": "Overall survival",
+    "neu": "Disease-free survival",
+    "etype": "Time-to-event surrogate",
+    "consortium": {
+      "name": "Adjuvant RCC endpoint evidence",
+      "year": 2019
+    },
+    "fda": {
+      "instrument": "Adjuvant approval (pembrolizumab)",
+      "label": "DFS as registrational endpoint",
+      "year": 2021.9
+    },
+    "lead": "≈2 yr",
+    "leadNum": 2,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "DFS enables adjuvant approval before survival matures, though RCC OS surrogacy is debated."
+  },
+  {
+    "id": "ovarian",
+    "area": "oncology",
+    "name": "Ovarian cancer",
+    "old": "Overall survival",
+    "neu": "PFS (+ CA-125 / GCIG)",
+    "etype": "Time-to-event + biomarker",
+    "consortium": {
+      "name": "GCIG endpoint criteria",
+      "year": 2010
+    },
+    "fda": {
+      "instrument": "Registrational endpoint",
+      "label": "PFS with maintenance approvals",
+      "year": 2014
+    },
+    "lead": "established",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Progression-free survival and CA-125 criteria give earlier reads than survival."
+  },
+  {
+    "id": "bladder-nmibc",
+    "area": "oncology",
+    "name": "BCG-unresponsive NMIBC",
+    "old": "Randomized, event-based",
+    "neu": "Complete response rate",
+    "etype": "Response endpoint (single-arm)",
+    "consortium": {
+      "name": "Bladder single-arm endpoint guidance",
+      "year": 2018
+    },
+    "fda": {
+      "instrument": "Approvals (pembrolizumab, nadofaragene, N-803)",
+      "label": "CR rate and duration in single-arm trials",
+      "year": 2020
+    },
+    "lead": "≈2 yr",
+    "leadNum": 2,
+    "burden": {
+      "cost": 4,
+      "time": 3,
+      "size": 4,
+      "dir": "ease"
+    },
+    "why": "A single-arm complete-response endpoint replaced randomized trials in a setting with few options."
+  },
+  {
+    "id": "hcc",
+    "area": "oncology",
+    "name": "Hepatocellular carcinoma",
+    "old": "Overall survival",
+    "neu": "PFS / ORR",
+    "etype": "Time-to-event + response",
+    "consortium": {
+      "name": "Liver-cancer endpoint evidence",
+      "year": 2015
+    },
+    "fda": {
+      "instrument": "Registrational + accelerated endpoints",
+      "label": "PFS/ORR alongside OS",
+      "year": 2017
+    },
+    "lead": "established",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Response and progression endpoints support earlier approval in advanced liver cancer."
+  },
+  {
+    "id": "gastric",
+    "area": "oncology",
+    "name": "Gastric / GEJ cancer",
+    "old": "Overall survival",
+    "neu": "PFS / ORR",
+    "etype": "Time-to-event + response",
+    "consortium": {
+      "name": "Upper-GI endpoint evidence",
+      "year": 2015
+    },
+    "fda": {
+      "instrument": "Registrational + accelerated endpoints",
+      "label": "PFS/ORR with biomarker selection",
+      "year": 2017
+    },
+    "lead": "established",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Response and progression endpoints, with HER2/Claudin selection, speed development."
+  },
+  {
+    "id": "gbm",
+    "area": "oncology",
+    "name": "Glioblastoma",
+    "old": "PFS (proposed surrogate)",
+    "neu": "Overall survival (retained)",
+    "etype": "Clinical outcome (surrogate rejected)",
+    "consortium": {
+      "name": "Neuro-oncology endpoint debate (RANO)",
+      "year": 2010
+    },
+    "fda": {
+      "instrument": "Endpoint expectations",
+      "label": "OS retained; PFS not accepted as surrogate",
+      "year": 2013
+    },
+    "lead": "hard",
+    "leadNum": 1,
+    "burden": {
+      "cost": 1,
+      "time": 1,
+      "size": 1,
+      "dir": "tighten"
+    },
+    "why": "Counter-case: attempts to use PFS as a surrogate failed, so survival remains the bar — trials stay long and large.",
+    "note": "Pseudoprogression and steroid effects undermine imaging-based progression endpoints in GBM."
+  },
+  {
+    "id": "neuroblastoma",
+    "area": "oncology",
+    "name": "High-risk neuroblastoma",
+    "old": "Overall survival",
+    "neu": "Event-free survival",
+    "etype": "Time-to-event surrogate",
+    "consortium": {
+      "name": "Pediatric-oncology cooperative groups",
+      "year": 2014
+    },
+    "fda": {
+      "instrument": "Registrational endpoint",
+      "label": "EFS in pediatric high-risk disease",
+      "year": 2017
+    },
+    "lead": "established",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "EFS provides an earlier endpoint in a rare pediatric cancer."
+  },
+  {
+    "id": "mrd",
+    "area": "hemonc",
+    "name": "Multiple myeloma",
+    "old": "PFS / OS",
+    "neu": "MRD",
+    "etype": "Measurable residual disease",
+    "consortium": {
+      "name": "i2TEAMM + Sylvester meta-analyses",
+      "year": "2020",
+      "artifact": "Patient- & trial-level MRD–PFS/OS pooled analyses"
+    },
+    "fda": {
+      "instrument": "ODAC vote, 12–0",
+      "label": "MRD accepted for accelerated approval",
+      "year": 2024.3
+    },
+    "later": {
+      "label": "Draft guidance on MRD & CR endpoints",
+      "year": 2026
+    },
+    "lead": "≈4 yr",
+    "leadNum": 4.3,
+    "burden": {
+      "cost": 3,
+      "time": 5,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Marrow MRD reads out far earlier than progression or death in a disease with long remissions.",
+    "note": "FDA noted MRD falls short of formal trial-level surrogacy; PFS retained as confirmatory endpoint.",
+    "scout": [
+      "Small/mid-cap myeloma developers able to switch to an MRD readout",
+      "MRD assay / NGS diagnostics vendors",
+      "CAR-T and bispecific players moving to earlier lines"
+    ],
+    "cites": [
+      {
+        "t": "ODAC recognizes MRD (OncLive)",
+        "u": "https://www.onclive.com/view/fda-s-odac-recognizes-mrd-as-an-accepted-end-point-for-accelerated-approval-in-multiple-myeloma"
+      },
+      {
+        "t": "New endpoint for approvals (MSK)",
+        "u": "https://www.mskcc.org/clinical-updates/new-endpoint-for-accelerated-approvals-in-multiple-myeloma"
+      }
+    ]
+  },
+  {
+    "id": "cml",
+    "area": "hemonc",
+    "name": "Chronic myeloid leukemia",
+    "old": "Survival / hematologic",
+    "neu": "Molecular response (BCR-ABL)",
+    "etype": "Molecular surrogate",
+    "consortium": {
+      "name": "ELN molecular-monitoring consensus",
+      "year": 2006
+    },
+    "fda": {
+      "instrument": "Registrational endpoint",
+      "label": "Major/deep molecular response",
+      "year": 2007
+    },
+    "lead": "established",
+    "leadNum": 1,
+    "burden": {
+      "cost": 4,
+      "time": 5,
+      "size": 4,
+      "dir": "ease"
+    },
+    "why": "Quantitative BCR-ABL transcript levels give a fast, standardized molecular readout."
+  },
+  {
+    "id": "cll",
+    "area": "hemonc",
+    "name": "Chronic lymphocytic leukemia",
+    "old": "PFS",
+    "neu": "Undetectable MRD",
+    "etype": "Measurable residual disease",
+    "consortium": {
+      "name": "CLL MRD harmonization work",
+      "year": 2018
+    },
+    "fda": {
+      "instrument": "Endpoint interest / trial adoption",
+      "label": "uMRD as emerging endpoint",
+      "year": 2021
+    },
+    "lead": "≈3 yr",
+    "leadNum": 3,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Undetectable MRD reads out earlier than progression in an indolent disease."
+  },
+  {
+    "id": "aml",
+    "area": "hemonc",
+    "name": "Acute myeloid leukemia",
+    "old": "Overall survival",
+    "neu": "CR + MRD",
+    "etype": "Response + residual disease",
+    "consortium": {
+      "name": "AML response-criteria consensus (ELN)",
+      "year": 2017
+    },
+    "fda": {
+      "instrument": "Registrational endpoints",
+      "label": "CR/CRh and MRD-negativity",
+      "year": 2018
+    },
+    "lead": "≈2 yr",
+    "leadNum": 2,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Composite remission and MRD give earlier reads in aggressive leukemia."
+  },
+  {
+    "id": "all",
+    "area": "hemonc",
+    "name": "Acute lymphoblastic leukemia",
+    "old": "Overall survival",
+    "neu": "MRD",
+    "etype": "Measurable residual disease",
+    "consortium": {
+      "name": "ALL MRD prognostic evidence",
+      "year": 2015
+    },
+    "fda": {
+      "instrument": "Approval (blinatumomab MRD indication)",
+      "label": "MRD as basis for approval",
+      "year": 2018.2
+    },
+    "lead": "≈3 yr",
+    "leadNum": 3,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "MRD is an established, powerful early endpoint in ALL."
+  },
+  {
+    "id": "dlbcl",
+    "area": "hemonc",
+    "name": "Diffuse large B-cell lymphoma",
+    "old": "Overall survival",
+    "neu": "EFS24 / PET-CR",
+    "etype": "Event + imaging surrogate",
+    "consortium": {
+      "name": "SEAL / lymphoma pooled analyses",
+      "year": 2018
+    },
+    "fda": {
+      "instrument": "Registrational endpoints",
+      "label": "EFS and metabolic complete response",
+      "year": 2019
+    },
+    "lead": "≈2 yr",
+    "leadNum": 2,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Event-free survival at 24 months and PET complete response predict long-term outcome."
+  },
+  {
+    "id": "follicular",
+    "area": "hemonc",
+    "name": "Follicular lymphoma",
+    "old": "Overall survival",
+    "neu": "CR / PFS (CR30)",
+    "etype": "Response + time-to-event",
+    "consortium": {
+      "name": "FLASH pooled analysis",
+      "year": 2018
+    },
+    "fda": {
+      "instrument": "Registrational + accelerated endpoints",
+      "label": "Complete response and PFS",
+      "year": 2019
+    },
+    "lead": "≈2 yr",
+    "leadNum": 2,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Complete response at 30 months correlates with survival in indolent lymphoma."
+  },
+  {
+    "id": "hodgkin",
+    "area": "hemonc",
+    "name": "Hodgkin lymphoma",
+    "old": "Overall survival",
+    "neu": "PET-adapted CR / PFS",
+    "etype": "Imaging-adapted response",
+    "consortium": {
+      "name": "PET-adapted trial evidence",
+      "year": 2012
+    },
+    "fda": {
+      "instrument": "Registrational endpoints",
+      "label": "Metabolic CR and PFS",
+      "year": 2015
+    },
+    "lead": "established",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Interim-PET-adapted response gives an early, functional readout."
+  },
+  {
+    "id": "mf",
+    "area": "hemonc",
+    "name": "Myelofibrosis",
+    "old": "Survival / clinical",
+    "neu": "Spleen volume (SVR35) + symptoms",
+    "etype": "Imaging + PRO composite",
+    "consortium": {
+      "name": "MPN endpoint consensus",
+      "year": 2010
+    },
+    "fda": {
+      "instrument": "Approvals (JAK inhibitors)",
+      "label": "SVR35 and total symptom score",
+      "year": 2011.9
+    },
+    "lead": "established",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Spleen volume reduction and symptom score give objective, short endpoints."
+  },
+  {
+    "id": "mds",
+    "area": "hemonc",
+    "name": "Myelodysplastic syndromes",
+    "old": "Survival / progression",
+    "neu": "Transfusion independence",
+    "etype": "Clinical response endpoint",
+    "consortium": {
+      "name": "MDS response-criteria consensus (IWG)",
+      "year": 2006
+    },
+    "fda": {
+      "instrument": "Registrational endpoint",
+      "label": "Red-cell transfusion independence",
+      "year": 2008
+    },
+    "lead": "established",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Transfusion independence is a patient-relevant endpoint readable within months."
+  },
+  {
+    "id": "alz",
+    "area": "neuro",
+    "name": "Alzheimer's disease",
+    "old": "CDR-SB / ADAS-Cog",
+    "neu": "Amyloid PET",
+    "etype": "Imaging biomarker (plaque)",
+    "consortium": {
+      "name": "Amyloid-imaging consortia (ADNI; C-Path CAMD)",
+      "year": "2013",
+      "artifact": "Amyloid PET standardization & qualification"
+    },
+    "fda": {
+      "instrument": "Accelerated approval (aducanumab)",
+      "label": "Approval on amyloid-plaque reduction",
+      "year": 2021.5
+    },
+    "later": {
+      "label": "Lecanemab full approval on cognition",
+      "year": 2023.5
+    },
+    "lead": "≈8 yr",
+    "leadNum": 8,
+    "burden": {
+      "cost": 2,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "An imaging biomarker measurable early substitutes for slow, noisy cognitive decline.",
+    "note": "Aducanumab's approval was contested; an advisory panel opposed it. ADNI has run since 2004.",
+    "scout": [
+      "Anti-amyloid and next-gen neurodegeneration developers",
+      "Blood biomarker platforms (p-tau217)",
+      "PET tracer and imaging-core vendors"
+    ]
+  },
+  {
+    "id": "als",
+    "area": "neuro",
+    "name": "ALS (SOD1)",
+    "old": "ALSFRS-R",
+    "neu": "Plasma NfL",
+    "etype": "Fluid biomarker",
+    "consortium": {
+      "name": "NfL biomarker validation (academic / ALS Assoc. / NIH)",
+      "year": "2018",
+      "artifact": "NfL as marker of neurodegeneration"
+    },
+    "fda": {
+      "instrument": "Accelerated approval (tofersen)",
+      "label": "Approval on plasma NfL reduction; AdComm unanimous",
+      "year": 2023.3
+    },
+    "later": null,
+    "lead": "≈5 yr",
+    "leadNum": 5.3,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 4,
+      "dir": "ease"
+    },
+    "why": "A blood biomarker of axonal injury detects disease-slowing earlier and with smaller samples than ALSFRS-R.",
+    "note": "Tofersen missed its primary clinical endpoint; approval rested on the NfL surrogate with confirmatory trial required.",
+    "cites": [
+      {
+        "t": "Tofersen approval (Biogen)",
+        "u": "https://investors.biogen.com/news-releases/news-release-details/fda-grants-accelerated-approval-qalsodytm-tofersen-sod1-als"
+      },
+      {
+        "t": "NfL significance (Quanterix)",
+        "u": "https://www.quanterix.com/news-media-center/press-releases/fda-accelerated-approval-of-tofersen-highlights-importance-of-blood-neurofilament-light-chain-as-surrogate-endpoint-in-neurology-therapeutic-trials/"
+      }
+    ]
+  },
+  {
+    "id": "ms",
+    "area": "neuro",
+    "name": "Multiple sclerosis",
+    "old": "EDSS / relapse rate",
+    "neu": "MRI lesions (T2 / Gd+)",
+    "etype": "Imaging biomarker",
+    "consortium": {
+      "name": "Academic MRI-endpoint consortia",
+      "year": 2001
+    },
+    "fda": {
+      "instrument": "Standard Phase 2 endpoint",
+      "label": "MRI lesion activity as proof-of-concept surrogate",
+      "year": 2002
+    },
+    "lead": "established",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "MRI lesion activity screens efficacy within months, long before disability accrues."
+  },
+  {
+    "id": "sma",
+    "area": "neuro",
+    "name": "Spinal muscular atrophy",
+    "old": "Ventilation-free survival",
+    "neu": "Motor milestones (CHOP-INTEND)",
+    "etype": "Functional milestone",
+    "consortium": {
+      "name": "SMA natural-history consortia",
+      "year": 2014
+    },
+    "fda": {
+      "instrument": "Approval (nusinersen)",
+      "label": "Motor-milestone attainment",
+      "year": 2016.9
+    },
+    "lead": "≈2 yr",
+    "leadNum": 2.5,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Milestone attainment against natural history enables small trials in severe disease."
+  },
+  {
+    "id": "dmd",
+    "area": "neuro",
+    "name": "Duchenne muscular dystrophy",
+    "old": "6MWT / NSAA",
+    "neu": "Dystrophin expression",
+    "etype": "Protein biomarker (surrogate)",
+    "consortium": {
+      "name": "Academic / PPMD dystrophin efforts",
+      "year": 2014
+    },
+    "fda": {
+      "instrument": "Accelerated approval (eteplirsen)",
+      "label": "Approval on dystrophin production",
+      "year": 2016.7
+    },
+    "lead": "≈2 yr",
+    "leadNum": 2,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 4,
+      "dir": "ease"
+    },
+    "why": "Measuring dystrophin substitutes for slow functional-decline endpoints.",
+    "note": "Eteplirsen's approval was highly controversial given small dystrophin increases and uncertain benefit."
+  },
+  {
+    "id": "migraine",
+    "area": "neuro",
+    "name": "Migraine prevention",
+    "old": "Acute attack response",
+    "neu": "Monthly migraine days",
+    "etype": "PRO count endpoint",
+    "consortium": {
+      "name": "Headache-endpoint consensus",
+      "year": 2016
+    },
+    "fda": {
+      "instrument": "CGRP-era approvals",
+      "label": "Reduction in monthly migraine days",
+      "year": 2018.4
+    },
+    "lead": "≈2 yr",
+    "leadNum": 2,
+    "burden": {
+      "cost": 2,
+      "time": 3,
+      "size": 2,
+      "dir": "ease"
+    },
+    "why": "A patient-reported monthly count is a clean, short preventive endpoint."
+  },
+  {
+    "id": "parkinsons",
+    "area": "neuro",
+    "name": "Parkinson's disease",
+    "old": "Symptomatic scales",
+    "neu": "MDS-UPDRS (disease-modification debated)",
+    "etype": "Functional scale",
+    "consortium": {
+      "name": "MDS-UPDRS + biomarker efforts (αSyn seed assays)",
+      "year": 2015
+    },
+    "fda": {
+      "instrument": "Endpoint expectations",
+      "label": "MDS-UPDRS; validated DM surrogate still lacking",
+      "year": 2019
+    },
+    "lead": "hard",
+    "leadNum": 1,
+    "burden": {
+      "cost": 2,
+      "time": 2,
+      "size": 2,
+      "dir": "tighten"
+    },
+    "why": "Counter-case: no accepted disease-modification surrogate, so trials remain long; seed-amplification assays are the emerging hope.",
+    "note": "Symptomatic effects can mask or mimic disease modification, keeping the endpoint bar high."
+  },
+  {
+    "id": "huntingtons",
+    "area": "neuro",
+    "name": "Huntington's disease",
+    "old": "TFC / clinical decline",
+    "neu": "cUHDRS (+ NfL emerging)",
+    "etype": "Composite + fluid biomarker",
+    "consortium": {
+      "name": "HD biomarker consortia (Enroll-HD)",
+      "year": 2016
+    },
+    "fda": {
+      "instrument": "Endpoint development",
+      "label": "Composite clinical score; NfL under study",
+      "year": 2020
+    },
+    "lead": "≈4 yr",
+    "leadNum": 4,
+    "burden": {
+      "cost": 2,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "A sensitive composite plus emerging NfL could shorten slow HD trials."
+  },
+  {
+    "id": "epilepsy",
+    "area": "neuro",
+    "name": "Focal epilepsy",
+    "old": "Clinical impression",
+    "neu": "Seizure-frequency reduction",
+    "etype": "Event-count endpoint",
+    "consortium": {
+      "name": "Epilepsy add-on trial consensus",
+      "year": 2000
+    },
+    "fda": {
+      "instrument": "Standard registrational endpoint",
+      "label": "Percent change in seizure frequency",
+      "year": 2002
+    },
+    "lead": "established",
+    "leadNum": 1,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Standardized seizure counts give an objective add-on efficacy endpoint."
+  },
+  {
+    "id": "mdd",
+    "area": "neuro",
+    "name": "Major depressive disorder",
+    "old": "Clinical impression",
+    "neu": "MADRS / HAM-D change",
+    "etype": "Rating-scale endpoint",
+    "consortium": {
+      "name": "Psychiatric rating-scale standards",
+      "year": 2000
+    },
+    "fda": {
+      "instrument": "Standard registrational endpoint",
+      "label": "Depression rating-scale change",
+      "year": 2002
+    },
+    "lead": "established",
+    "leadNum": 1,
+    "burden": {
+      "cost": 2,
+      "time": 3,
+      "size": 2,
+      "dir": "ease"
+    },
+    "why": "Validated depression scales provide short, standardized endpoints, though placebo response is high."
+  },
+  {
+    "id": "schizophrenia",
+    "area": "neuro",
+    "name": "Schizophrenia",
+    "old": "Clinical impression",
+    "neu": "PANSS total change",
+    "etype": "Rating-scale endpoint",
+    "consortium": {
+      "name": "Psychiatric rating-scale standards",
+      "year": 2000
+    },
+    "fda": {
+      "instrument": "Standard registrational endpoint",
+      "label": "PANSS change",
+      "year": 2002
+    },
+    "lead": "established",
+    "leadNum": 1,
+    "burden": {
+      "cost": 2,
+      "time": 3,
+      "size": 2,
+      "dir": "ease"
+    },
+    "why": "PANSS gives a standardized symptom endpoint over short trials."
+  },
+  {
+    "id": "fa",
+    "area": "neuro",
+    "name": "Friedreich's ataxia",
+    "old": "Long-term decline",
+    "neu": "mFARS change",
+    "etype": "Functional rating scale",
+    "consortium": {
+      "name": "FA natural-history consortia (FACOMS)",
+      "year": 2018
+    },
+    "fda": {
+      "instrument": "Approval (omaveloxolone)",
+      "label": "mFARS change over ~1 year",
+      "year": 2023.1
+    },
+    "lead": "≈5 yr",
+    "leadNum": 5,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "A validated ataxia scale plus natural-history data enabled approval in a rare disease."
+  },
+  {
+    "id": "mg",
+    "area": "neuro",
+    "name": "Myasthenia gravis",
+    "old": "Clinical impression",
+    "neu": "MG-ADL + QMG",
+    "etype": "Composite functional endpoint",
+    "consortium": {
+      "name": "MG endpoint consensus",
+      "year": 2016
+    },
+    "fda": {
+      "instrument": "Approvals (complement / FcRn inhibitors)",
+      "label": "MG-ADL and QMG change",
+      "year": 2017.5
+    },
+    "lead": "established",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Validated functional composites give clear, short endpoints for new mechanisms."
+  },
+  {
+    "id": "nmosd",
+    "area": "neuro",
+    "name": "Neuromyelitis optica (NMOSD)",
+    "old": "Disability accrual",
+    "neu": "Time to relapse / attack rate",
+    "etype": "Event-based endpoint",
+    "consortium": {
+      "name": "NMOSD trial-design consensus",
+      "year": 2017
+    },
+    "fda": {
+      "instrument": "Approvals (eculizumab, satralizumab, inebilizumab)",
+      "label": "Reduction in attack risk",
+      "year": 2019.5
+    },
+    "lead": "≈2 yr",
+    "leadNum": 2,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Attack prevention in a relapsing rare disease gives a tractable event endpoint."
+  },
+  {
+    "id": "narcolepsy",
+    "area": "neuro",
+    "name": "Narcolepsy",
+    "old": "Clinical impression",
+    "neu": "Cataplexy rate + ESS / MWT",
+    "etype": "Event + objective measures",
+    "consortium": {
+      "name": "Sleep-endpoint standards",
+      "year": 2010
+    },
+    "fda": {
+      "instrument": "Registrational endpoints",
+      "label": "Cataplexy frequency and sleepiness measures",
+      "year": 2014
+    },
+    "lead": "established",
+    "leadNum": 1,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Objective sleep measures and cataplexy counts give clean endpoints."
+  },
+  {
+    "id": "ppd",
+    "area": "neuro",
+    "name": "Postpartum depression",
+    "old": "Standard MDD path",
+    "neu": "HAM-D change (rapid)",
+    "etype": "Rating-scale endpoint",
+    "consortium": {
+      "name": "PPD-specific trial design",
+      "year": 2018
+    },
+    "fda": {
+      "instrument": "Approvals (brexanolone, zuranolone)",
+      "label": "Rapid HAM-D change",
+      "year": 2019.2
+    },
+    "lead": "≈1 yr",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "A defined rapid-onset endpoint in a specific population enabled targeted approvals."
+  },
+  {
+    "id": "td",
+    "area": "neuro",
+    "name": "Tardive dyskinesia",
+    "old": "Clinical impression",
+    "neu": "AIMS change",
+    "etype": "Rating-scale endpoint",
+    "consortium": {
+      "name": "Movement-disorder scale standards",
+      "year": 2015
+    },
+    "fda": {
+      "instrument": "Approvals (VMAT2 inhibitors)",
+      "label": "AIMS change",
+      "year": 2017.3
+    },
+    "lead": "established",
+    "leadNum": 1,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "The AIMS scale gives a standardized movement endpoint."
+  },
+  {
+    "id": "uc",
+    "area": "immunology",
+    "name": "Ulcerative colitis",
+    "old": "Clinical remission (PGA)",
+    "neu": "PRO + endoscopic + histologic",
+    "etype": "Composite / deeper healing",
+    "consortium": {
+      "name": "IOIBD STRIDE / STRIDE-II consensus",
+      "year": "2015",
+      "artifact": "Treat-to-target: endoscopic & histologic healing"
+    },
+    "fda": {
+      "instrument": "Draft guidance",
+      "label": "Endoscopic improvement/remission; PRO without physician global assessment",
+      "year": 2022
+    },
+    "later": {
+      "label": "2016 guidance (endoscopy + histology)",
+      "year": 2016,
+      "before": true
+    },
+    "lead": "≈7 yr",
+    "leadNum": 7,
+    "burden": {
+      "cost": 3,
+      "time": 2,
+      "size": 3,
+      "dir": "tighten"
+    },
+    "why": "Counter-case: endpoints deepened toward endoscopic/histologic remission, raising the bar.",
+    "note": "Deeper-remission endpoints predict outcomes better but can increase sample size.",
+    "scout": [
+      "Advanced IBD therapeutics able to hit histologic remission",
+      "Central-read endoscopy and AI digital-pathology vendors",
+      "Noninvasive-monitoring plays"
+    ]
+  },
+  {
+    "id": "crohns",
+    "area": "immunology",
+    "name": "Crohn's disease",
+    "old": "CDAI (clinical)",
+    "neu": "PRO + endoscopic (SES-CD)",
+    "etype": "Composite + endoscopic",
+    "consortium": {
+      "name": "IOIBD STRIDE / STRIDE-II consensus",
+      "year": 2015
+    },
+    "fda": {
+      "instrument": "Guidance evolution",
+      "label": "Move away from CDAI toward PRO + endoscopy",
+      "year": 2022
+    },
+    "lead": "≈7 yr",
+    "leadNum": 7,
+    "burden": {
+      "cost": 3,
+      "time": 2,
+      "size": 3,
+      "dir": "tighten"
+    },
+    "why": "Counter-case: endpoints deepened toward endoscopic healing, raising the bar.",
+    "note": "Deeper endpoints improve outcome prediction but lower response rates and enlarge trials."
+  },
+  {
+    "id": "ra",
+    "area": "immunology",
+    "name": "Rheumatoid arthritis",
+    "old": "Clinical improvement",
+    "neu": "ACR responses + radiographic",
+    "etype": "Composite + structural",
+    "consortium": {
+      "name": "ACR / OMERACT endpoint consensus",
+      "year": 2000
+    },
+    "fda": {
+      "instrument": "Standard registrational endpoints",
+      "label": "Composite responder + radiographic claims",
+      "year": 2002
+    },
+    "lead": "established",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 2,
+      "time": 3,
+      "size": 2,
+      "dir": "ease"
+    },
+    "why": "Standardized responder indices and structural imaging gave RA an efficient template."
+  },
+  {
+    "id": "lupus",
+    "area": "immunology",
+    "name": "Systemic lupus erythematosus",
+    "old": "Ad hoc clinical",
+    "neu": "SRI-4 / BICLA composite",
+    "etype": "Composite responder index",
+    "consortium": {
+      "name": "Lupus composite-index development",
+      "year": 2011
+    },
+    "fda": {
+      "instrument": "Approvals (belimumab and after)",
+      "label": "Composite responder indices",
+      "year": 2011.2
+    },
+    "lead": "hard",
+    "leadNum": 1,
+    "burden": {
+      "cost": 2,
+      "time": 2,
+      "size": 2,
+      "dir": "tighten"
+    },
+    "why": "Composite indices standardized lupus trials, but high placebo response keeps them difficult and large.",
+    "note": "Among the hardest endpoints in medicine; many programs fail on placebo response."
+  },
+  {
+    "id": "psa",
+    "area": "immunology",
+    "name": "Psoriatic arthritis",
+    "old": "Clinical improvement",
+    "neu": "ACR + PASI + MDA",
+    "etype": "Multi-domain composite",
+    "consortium": {
+      "name": "GRAPPA / OMERACT-PsA consensus",
+      "year": 2012
+    },
+    "fda": {
+      "instrument": "Registrational endpoints",
+      "label": "ACR20 with skin and minimal-disease-activity",
+      "year": 2014
+    },
+    "lead": "established",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 2,
+      "time": 3,
+      "size": 2,
+      "dir": "ease"
+    },
+    "why": "Multi-domain composites capture joint and skin response together."
+  },
+  {
+    "id": "as",
+    "area": "immunology",
+    "name": "Axial spondyloarthritis",
+    "old": "Clinical impression",
+    "neu": "ASAS40 (+ BASDAI)",
+    "etype": "Composite responder index",
+    "consortium": {
+      "name": "ASAS response-criteria consensus",
+      "year": 2009
+    },
+    "fda": {
+      "instrument": "Registrational endpoints",
+      "label": "ASAS response criteria",
+      "year": 2013
+    },
+    "lead": "established",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "ASAS composites give a validated responder endpoint."
+  },
+  {
+    "id": "ssc",
+    "area": "immunology",
+    "name": "Systemic sclerosis",
+    "old": "Ad hoc clinical",
+    "neu": "mRSS + FVC (ACR-CRISS)",
+    "etype": "Composite (hard)",
+    "consortium": {
+      "name": "Scleroderma composite (CRISS) development",
+      "year": 2016
+    },
+    "fda": {
+      "instrument": "Endpoint development",
+      "label": "Composite skin + lung measures",
+      "year": 2019
+    },
+    "lead": "hard",
+    "leadNum": 1,
+    "burden": {
+      "cost": 2,
+      "time": 2,
+      "size": 2,
+      "dir": "tighten"
+    },
+    "why": "Counter-case: heterogeneity and slow progression make composite endpoints demanding and large.",
+    "note": "Skin score variability and organ heterogeneity complicate trial design."
+  },
+  {
+    "id": "sjogrens",
+    "area": "immunology",
+    "name": "Sjögren's disease",
+    "old": "Ad hoc clinical",
+    "neu": "ESSDAI / composite",
+    "etype": "Composite (hard)",
+    "consortium": {
+      "name": "Sjögren's endpoint consensus",
+      "year": 2015
+    },
+    "fda": {
+      "instrument": "Endpoint development",
+      "label": "Systemic activity composite",
+      "year": 2020
+    },
+    "lead": "hard",
+    "leadNum": 1,
+    "burden": {
+      "cost": 2,
+      "time": 2,
+      "size": 2,
+      "dir": "tighten"
+    },
+    "why": "Counter-case: no fully validated responsive endpoint, keeping trials difficult.",
+    "note": "Symptom-biology dissociation complicates endpoint selection."
+  },
+  {
+    "id": "gca",
+    "area": "immunology",
+    "name": "Giant cell arteritis",
+    "old": "Clinical relapse",
+    "neu": "Sustained glucocorticoid-free remission",
+    "etype": "Composite steroid-sparing",
+    "consortium": {
+      "name": "Vasculitis endpoint consensus",
+      "year": 2015
+    },
+    "fda": {
+      "instrument": "Approval (tocilizumab)",
+      "label": "Sustained steroid-free remission",
+      "year": 2017.4
+    },
+    "lead": "established",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "A steroid-sparing remission endpoint gives a clear, patient-relevant target."
+  },
+  {
+    "id": "myositis",
+    "area": "immunology",
+    "name": "Dermatomyositis / myositis",
+    "old": "Ad hoc clinical",
+    "neu": "Total Improvement Score (TIS)",
+    "etype": "Composite responder index",
+    "consortium": {
+      "name": "IMACS / myositis consensus",
+      "year": 2016
+    },
+    "fda": {
+      "instrument": "Endpoint adoption",
+      "label": "TIS composite",
+      "year": 2021
+    },
+    "lead": "≈3 yr",
+    "leadNum": 3,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "A validated composite improvement score standardized rare-myopathy trials."
+  },
+  {
+    "id": "ln",
+    "area": "immunology",
+    "name": "Lupus nephritis",
+    "old": "Long-term renal outcomes",
+    "neu": "Complete renal response",
+    "etype": "Composite renal endpoint",
+    "consortium": {
+      "name": "LN renal-response consensus",
+      "year": 2018
+    },
+    "fda": {
+      "instrument": "Approvals (belimumab, voclosporin)",
+      "label": "Complete renal response at 1–2 years",
+      "year": 2021
+    },
+    "lead": "≈3 yr",
+    "leadNum": 3,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "A composite renal response reads out years before hard kidney outcomes."
+  },
+  {
+    "id": "psoriasis",
+    "area": "derm",
+    "name": "Plaque psoriasis",
+    "old": "PASI 75",
+    "neu": "PASI 90 / 100 + IGA",
+    "etype": "Skin severity index",
+    "consortium": {
+      "name": "Dermatology endpoint consensus",
+      "year": 2014
+    },
+    "fda": {
+      "instrument": "Raised efficacy expectations",
+      "label": "PASI 90/100 and IGA 0/1",
+      "year": 2015
+    },
+    "lead": "tightened",
+    "leadNum": 1,
+    "burden": {
+      "cost": 2,
+      "time": 2,
+      "size": 3,
+      "dir": "tighten"
+    },
+    "why": "Counter-case: as biologics improved, the standard rose from PASI 75 to near-total clearance.",
+    "note": "Driven by therapeutic progress rather than regulatory easing."
+  },
+  {
+    "id": "atopic",
+    "area": "derm",
+    "name": "Atopic dermatitis",
+    "old": "Clinical severity",
+    "neu": "EASI-75 + IGA 0/1",
+    "etype": "Composite severity",
+    "consortium": {
+      "name": "Dermatology endpoint harmonization",
+      "year": 2016
+    },
+    "fda": {
+      "instrument": "Approvals (dupilumab and after)",
+      "label": "IGA 0/1 and EASI-75 co-primary",
+      "year": 2017.2
+    },
+    "lead": "≈1 yr",
+    "leadNum": 1,
+    "burden": {
+      "cost": 2,
+      "time": 3,
+      "size": 2,
+      "dir": "ease"
+    },
+    "why": "Harmonized composite skin endpoints gave a clear registrational path."
+  },
+  {
+    "id": "hs",
+    "area": "derm",
+    "name": "Hidradenitis suppurativa",
+    "old": "Ad hoc clinical",
+    "neu": "HiSCR",
+    "etype": "Composite responder index",
+    "consortium": {
+      "name": "HS clinical-response consensus",
+      "year": 2014
+    },
+    "fda": {
+      "instrument": "Approval (adalimumab and after)",
+      "label": "HiSCR responder rate",
+      "year": 2015.7
+    },
+    "lead": "established",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "A validated responder index defined efficacy in a previously endpoint-poor disease."
+  },
+  {
+    "id": "vitiligo",
+    "area": "derm",
+    "name": "Vitiligo",
+    "old": "No approved endpoint",
+    "neu": "F-VASI repigmentation",
+    "etype": "Imaging severity index",
+    "consortium": {
+      "name": "Vitiligo endpoint consensus (VWG)",
+      "year": 2018
+    },
+    "fda": {
+      "instrument": "Approval (ruxolitinib cream)",
+      "label": "Facial VASI repigmentation",
+      "year": 2022.6
+    },
+    "lead": "≈4 yr",
+    "leadNum": 4,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "A quantified repigmentation endpoint enabled the first approved treatment."
+  },
+  {
+    "id": "alopecia",
+    "area": "derm",
+    "name": "Alopecia areata",
+    "old": "No approved endpoint",
+    "neu": "SALT score",
+    "etype": "Scalp severity index",
+    "consortium": {
+      "name": "Alopecia severity-tool consensus",
+      "year": 2018
+    },
+    "fda": {
+      "instrument": "Approvals (JAK inhibitors)",
+      "label": "SALT-based regrowth response",
+      "year": 2022.5
+    },
+    "lead": "≈4 yr",
+    "leadNum": 4,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "A standardized hair-loss score enabled the first systemic approvals."
+  },
+  {
+    "id": "csu",
+    "area": "derm",
+    "name": "Chronic spontaneous urticaria",
+    "old": "Clinical impression",
+    "neu": "UAS7",
+    "etype": "PRO activity score",
+    "consortium": {
+      "name": "Urticaria activity-score standards",
+      "year": 2012
+    },
+    "fda": {
+      "instrument": "Approvals (omalizumab and after)",
+      "label": "UAS7 change",
+      "year": 2014.2
+    },
+    "lead": "established",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "A patient-reported weekly activity score gives a clean, short endpoint."
+  },
+  {
+    "id": "prurigo",
+    "area": "derm",
+    "name": "Prurigo nodularis",
+    "old": "Ad hoc clinical",
+    "neu": "Itch NRS + IGA",
+    "etype": "PRO + severity",
+    "consortium": {
+      "name": "Chronic-itch endpoint consensus",
+      "year": 2018
+    },
+    "fda": {
+      "instrument": "Approval (dupilumab)",
+      "label": "Itch NRS and lesion response",
+      "year": 2022.7
+    },
+    "lead": "≈4 yr",
+    "leadNum": 4,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Combining itch PRO with lesion severity defined efficacy in a hard-to-measure disease."
+  },
+  {
+    "id": "t2d",
+    "area": "cardiometabolic",
+    "name": "Type 2 diabetes",
+    "old": "Clinical / CV outcomes",
+    "neu": "HbA1c",
+    "etype": "Glycemic surrogate",
+    "consortium": {
+      "name": "Diabetes glycemic-surrogate consensus",
+      "year": 1997
+    },
+    "fda": {
+      "instrument": "Standard registrational endpoint",
+      "label": "HbA1c reduction (with CV safety)",
+      "year": 1998
+    },
+    "lead": "established",
+    "leadNum": 1,
+    "burden": {
+      "cost": 4,
+      "time": 5,
+      "size": 4,
+      "dir": "ease"
+    },
+    "why": "The canonical surrogate: a short, small HbA1c trial suffices for efficacy."
+  },
+  {
+    "id": "lipids",
+    "area": "cardiometabolic",
+    "name": "Dyslipidemia",
+    "old": "CV events (MACE)",
+    "neu": "LDL-C",
+    "etype": "Lipid surrogate",
+    "consortium": {
+      "name": "Cardiovascular lipid-surrogate consensus",
+      "year": 1997
+    },
+    "fda": {
+      "instrument": "Standard registrational endpoint",
+      "label": "LDL-C lowering (with CVOT follow-up)",
+      "year": 1998
+    },
+    "lead": "established",
+    "leadNum": 1,
+    "burden": {
+      "cost": 4,
+      "time": 5,
+      "size": 4,
+      "dir": "ease"
+    },
+    "why": "LDL-C lets lipid drugs register on a short biomarker trial."
+  },
+  {
+    "id": "obesity",
+    "area": "cardiometabolic",
+    "name": "Obesity",
+    "old": "Comorbidity outcomes",
+    "neu": "Percent body-weight reduction",
+    "etype": "Anthropometric endpoint",
+    "consortium": {
+      "name": "FDA obesity-endpoint guidance",
+      "year": 2007
+    },
+    "fda": {
+      "instrument": "Standard registrational endpoint",
+      "label": "Percent weight loss and responder rate",
+      "year": 2007
+    },
+    "lead": "established",
+    "leadNum": 1,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "A weight-based endpoint gives a fast, clear registrational path."
+  },
+  {
+    "id": "htn",
+    "area": "cardiometabolic",
+    "name": "Hypertension",
+    "old": "CV events",
+    "neu": "Blood pressure",
+    "etype": "Physiologic surrogate",
+    "consortium": {
+      "name": "Cardiovascular BP-surrogate consensus",
+      "year": 1997
+    },
+    "fda": {
+      "instrument": "Standard registrational endpoint",
+      "label": "Change in systolic/diastolic BP",
+      "year": 1998
+    },
+    "lead": "established",
+    "leadNum": 1,
+    "burden": {
+      "cost": 4,
+      "time": 5,
+      "size": 4,
+      "dir": "ease"
+    },
+    "why": "Blood pressure is a long-accepted surrogate enabling small, short trials."
+  },
+  {
+    "id": "gout",
+    "area": "cardiometabolic",
+    "name": "Gout",
+    "old": "Flare frequency",
+    "neu": "Serum urate target",
+    "etype": "Biomarker target",
+    "consortium": {
+      "name": "Rheumatology urate-target consensus",
+      "year": 2008
+    },
+    "fda": {
+      "instrument": "Standard registrational endpoint",
+      "label": "Proportion reaching urate target",
+      "year": 2009
+    },
+    "lead": "established",
+    "leadNum": 1,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "A serum-urate target gives a short, objective biomarker endpoint."
+  },
+  {
+    "id": "hf",
+    "area": "cardiometabolic",
+    "name": "Heart failure",
+    "old": "CV death / HF hospitalization",
+    "neu": "KCCQ (symptoms) + NT-proBNP",
+    "etype": "PRO + biomarker",
+    "consortium": {
+      "name": "HF PRO / biomarker qualification",
+      "year": 2020
+    },
+    "fda": {
+      "instrument": "Symptom / functional claims",
+      "label": "KCCQ recognized alongside outcomes",
+      "year": 2023
+    },
+    "lead": "≈3 yr",
+    "leadNum": 3,
+    "burden": {
+      "cost": 2,
+      "time": 3,
+      "size": 2,
+      "dir": "ease"
+    },
+    "why": "Validated symptom PROs and biomarkers add faster-reading endpoints alongside hard outcomes."
+  },
+  {
+    "id": "afib",
+    "area": "cardiometabolic",
+    "name": "Atrial fibrillation",
+    "old": "Composite clinical",
+    "neu": "Stroke / systemic embolism",
+    "etype": "Event endpoint",
+    "consortium": {
+      "name": "Anticoagulation trial standards",
+      "year": 2005
+    },
+    "fda": {
+      "instrument": "Registrational endpoint",
+      "label": "Stroke/systemic-embolism prevention",
+      "year": 2010
+    },
+    "lead": "established",
+    "leadNum": 1,
+    "burden": {
+      "cost": 2,
+      "time": 2,
+      "size": 2,
+      "dir": "ease"
+    },
+    "why": "A defined thromboembolic event endpoint standardized anticoagulant trials."
+  },
+  {
+    "id": "lpa",
+    "area": "cardiometabolic",
+    "name": "Elevated Lp(a)",
+    "old": "CV events (MACE)",
+    "neu": "Lp(a) reduction (emerging)",
+    "etype": "Lipid surrogate (unproven)",
+    "consortium": {
+      "name": "Lp(a) lowering programs / CVOTs",
+      "year": 2020
+    },
+    "fda": {
+      "instrument": "Under evaluation",
+      "label": "Lp(a) reduction; outcome trials ongoing",
+      "year": 2025
+    },
+    "lead": "≈5 yr",
+    "leadNum": 5,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "If Lp(a) reduction is validated against events, it would enable far shorter trials than CVOTs.",
+    "note": "Not yet an accepted efficacy surrogate; large outcome trials will decide."
+  },
+  {
+    "id": "attr-cm",
+    "area": "cardiometabolic",
+    "name": "ATTR cardiomyopathy",
+    "old": "Mortality",
+    "neu": "CV death + hospitalization (+ 6MWT/KCCQ)",
+    "etype": "Composite outcome",
+    "consortium": {
+      "name": "ATTR-CM trial-design work",
+      "year": 2015
+    },
+    "fda": {
+      "instrument": "Approval (tafamidis and after)",
+      "label": "Mortality/hospitalization composite",
+      "year": 2019.4
+    },
+    "lead": "≈4 yr",
+    "leadNum": 4,
+    "burden": {
+      "cost": 2,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "A hierarchical composite plus functional measures made a rare cardiomyopathy tractable."
+  },
+  {
+    "id": "hcm",
+    "area": "cardiometabolic",
+    "name": "Obstructive HCM",
+    "old": "Clinical outcomes",
+    "neu": "LVOT gradient + pVO2 / NYHA",
+    "etype": "Physiologic + functional",
+    "consortium": {
+      "name": "HCM endpoint development",
+      "year": 2018
+    },
+    "fda": {
+      "instrument": "Approval (mavacamten)",
+      "label": "Exercise capacity and gradient",
+      "year": 2022.3
+    },
+    "lead": "≈4 yr",
+    "leadNum": 4,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Physiologic and functional endpoints enabled approval in a genetic heart disease."
+  },
+  {
+    "id": "t1d",
+    "area": "cardiometabolic",
+    "name": "Type 1 diabetes (onset delay)",
+    "old": "Clinical diabetes onset",
+    "neu": "Time to stage 3 / C-peptide",
+    "etype": "Time-to-event + biomarker",
+    "consortium": {
+      "name": "TrialNet / TN-10 natural history",
+      "year": 2015
+    },
+    "fda": {
+      "instrument": "Approval (teplizumab)",
+      "label": "Delay of clinical-stage onset",
+      "year": 2022.9
+    },
+    "lead": "≈8 yr",
+    "leadNum": 8,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Delaying progression in at-risk individuals defined a preventive endpoint."
+  },
+  {
+    "id": "htg",
+    "area": "cardiometabolic",
+    "name": "Severe hypertriglyceridemia",
+    "old": "Pancreatitis outcomes",
+    "neu": "Triglyceride reduction",
+    "etype": "Lipid surrogate",
+    "consortium": {
+      "name": "Lipid-surrogate consensus",
+      "year": 2015
+    },
+    "fda": {
+      "instrument": "Registrational endpoint",
+      "label": "Percent triglyceride reduction",
+      "year": 2018
+    },
+    "lead": "established",
+    "leadNum": 1,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Triglyceride lowering gives a short biomarker endpoint for a rare metabolic risk."
+  },
+  {
+    "id": "hiv",
+    "area": "infectious",
+    "name": "HIV",
+    "old": "AIDS / death (clinical)",
+    "neu": "Plasma HIV-1 RNA (viral load)",
+    "etype": "Virologic surrogate",
+    "consortium": {
+      "name": "NIH / FDA virologic-endpoint consensus",
+      "year": 1996
+    },
+    "fda": {
+      "instrument": "Accelerated + traditional approval basis",
+      "label": "Undetectable viral load",
+      "year": 1997
+    },
+    "lead": "landmark",
+    "leadNum": 1,
+    "burden": {
+      "cost": 5,
+      "time": 5,
+      "size": 4,
+      "dir": "ease"
+    },
+    "why": "Viral load transformed HIV development: undetectable RNA in weeks replaced years of progression follow-up.",
+    "note": "One of the most consequential surrogate acceptances in modern drug development."
+  },
+  {
+    "id": "hcv",
+    "area": "infectious",
+    "name": "Hepatitis C",
+    "old": "Liver outcomes",
+    "neu": "SVR (sustained virologic response)",
+    "etype": "Virologic cure surrogate",
+    "consortium": {
+      "name": "Hepatology / FDA SVR consensus",
+      "year": 2007
+    },
+    "fda": {
+      "instrument": "Registrational endpoint (DAA era)",
+      "label": "SVR as basis for approval",
+      "year": 2011
+    },
+    "lead": "≈2 yr",
+    "leadNum": 2,
+    "burden": {
+      "cost": 4,
+      "time": 4,
+      "size": 4,
+      "dir": "ease"
+    },
+    "why": "SVR is a cure endpoint readable months after therapy."
+  },
+  {
+    "id": "hbv",
+    "area": "infectious",
+    "name": "Hepatitis B",
+    "old": "Clinical progression",
+    "neu": "HBV DNA suppression",
+    "etype": "Virologic surrogate",
+    "consortium": {
+      "name": "Hepatology virologic-endpoint consensus",
+      "year": 2000
+    },
+    "fda": {
+      "instrument": "Registrational endpoint",
+      "label": "Viral suppression; functional-cure work ongoing",
+      "year": 2002
+    },
+    "lead": "established",
+    "leadNum": 1,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Viral suppression gives an objective endpoint; functional cure is the current frontier."
+  },
+  {
+    "id": "hdv",
+    "area": "infectious",
+    "name": "Hepatitis D",
+    "old": "Cirrhosis outcomes",
+    "neu": "HDV RNA + ALT",
+    "etype": "Virologic + biochemical",
+    "consortium": {
+      "name": "Delta-hepatitis endpoint work",
+      "year": 2018
+    },
+    "fda": {
+      "instrument": "Approval pathway (bulevirtide in EU; US evolving)",
+      "label": "Combined virologic + ALT response",
+      "year": 2023
+    },
+    "lead": "≈5 yr",
+    "leadNum": 5,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "A combined virologic-biochemical endpoint enabled progress in a severe co-infection."
+  },
+  {
+    "id": "influenza",
+    "area": "infectious",
+    "name": "Influenza",
+    "old": "Complications",
+    "neu": "Time to symptom resolution (+ viral load)",
+    "etype": "Clinical + virologic",
+    "consortium": {
+      "name": "Antiviral endpoint standards",
+      "year": 2005
+    },
+    "fda": {
+      "instrument": "Registrational endpoint",
+      "label": "Time to alleviation of symptoms",
+      "year": 2010
+    },
+    "lead": "established",
+    "leadNum": 1,
+    "burden": {
+      "cost": 4,
+      "time": 4,
+      "size": 4,
+      "dir": "ease"
+    },
+    "why": "Symptom-resolution time and viral shedding give short antiviral endpoints."
+  },
+  {
+    "id": "covid",
+    "area": "infectious",
+    "name": "COVID-19",
+    "old": "Mortality",
+    "neu": "Hospitalization / recovery (+ viral load)",
+    "etype": "Clinical + virologic",
+    "consortium": {
+      "name": "Pandemic trial frameworks (ACTIV)",
+      "year": 2020
+    },
+    "fda": {
+      "instrument": "Registrational endpoints",
+      "label": "Hospitalization-or-death; time to recovery",
+      "year": 2021
+    },
+    "lead": "≈1 yr",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 4,
+      "time": 4,
+      "size": 4,
+      "dir": "ease"
+    },
+    "why": "Composite clinical endpoints and viral load enabled rapid antiviral development."
+  },
+  {
+    "id": "cdiff",
+    "area": "infectious",
+    "name": "C. difficile infection",
+    "old": "Clinical cure only",
+    "neu": "Sustained clinical response / recurrence",
+    "etype": "Composite clinical endpoint",
+    "consortium": {
+      "name": "CDI endpoint consensus",
+      "year": 2016
+    },
+    "fda": {
+      "instrument": "Approvals (microbiome therapeutics)",
+      "label": "Reduction in recurrence",
+      "year": 2022.6
+    },
+    "lead": "≈6 yr",
+    "leadNum": 6,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Shifting to recurrence prevention defined efficacy for microbiome therapies."
+  },
+  {
+    "id": "tb",
+    "area": "infectious",
+    "name": "Tuberculosis",
+    "old": "Relapse-free cure (long)",
+    "neu": "Sputum culture conversion",
+    "etype": "Microbiologic surrogate",
+    "consortium": {
+      "name": "TB endpoint / CPTR consortia",
+      "year": 2012
+    },
+    "fda": {
+      "instrument": "Endpoint use",
+      "label": "Culture conversion supporting shorter regimens",
+      "year": 2019
+    },
+    "lead": "≈7 yr",
+    "leadNum": 7,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Culture conversion is an earlier microbiologic read than long relapse-free cure."
+  },
+  {
+    "id": "absssi",
+    "area": "infectious",
+    "name": "Acute bacterial skin infection",
+    "old": "Test-of-cure (late)",
+    "neu": "Early clinical response (48–72h)",
+    "etype": "Early response endpoint",
+    "consortium": {
+      "name": "Antibacterial endpoint reform",
+      "year": 2010
+    },
+    "fda": {
+      "instrument": "Guidance shift",
+      "label": "Early clinical response as primary endpoint",
+      "year": 2013
+    },
+    "lead": "≈3 yr",
+    "leadNum": 3,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "An early-response endpoint replaced late test-of-cure, shortening antibiotic trials."
+  },
+  {
+    "id": "asthma",
+    "area": "respiratory",
+    "name": "Asthma & COPD",
+    "old": "Exacerbations / clinical",
+    "neu": "FEV1",
+    "etype": "Spirometry surrogate",
+    "consortium": {
+      "name": "Pulmonary spirometry-endpoint consensus",
+      "year": 1998
+    },
+    "fda": {
+      "instrument": "Standard registrational endpoint",
+      "label": "FEV1 with exacerbation endpoints",
+      "year": 2000
+    },
+    "lead": "established",
+    "leadNum": 1,
+    "burden": {
+      "cost": 4,
+      "time": 4,
+      "size": 4,
+      "dir": "ease"
+    },
+    "why": "Spirometry gives a fast, objective lung-function endpoint."
+  },
+  {
+    "id": "cf",
+    "area": "respiratory",
+    "name": "Cystic fibrosis",
+    "old": "Survival / exacerbations",
+    "neu": "ppFEV1 + sweat chloride",
+    "etype": "Function + biomarker",
+    "consortium": {
+      "name": "CF Foundation therapeutics network",
+      "year": 2010
+    },
+    "fda": {
+      "instrument": "Approvals (ivacaftor and modulators)",
+      "label": "CFTR-function biomarker enables small trials",
+      "year": 2012
+    },
+    "lead": "≈2 yr",
+    "leadNum": 2,
+    "burden": {
+      "cost": 4,
+      "time": 4,
+      "size": 4,
+      "dir": "ease"
+    },
+    "why": "Sweat chloride plus ppFEV1 let modulator trials run small and fast, extending to rare mutations via in-vitro data."
+  },
+  {
+    "id": "ipf",
+    "area": "respiratory",
+    "name": "Idiopathic pulmonary fibrosis",
+    "old": "Survival",
+    "neu": "FVC decline (annual)",
+    "etype": "Physiologic surrogate",
+    "consortium": {
+      "name": "Pulmonary-fibrosis endpoint consensus",
+      "year": 2012
+    },
+    "fda": {
+      "instrument": "Approvals (pirfenidone, nintedanib)",
+      "label": "Slowing of annual FVC decline",
+      "year": 2014.8
+    },
+    "lead": "≈2 yr",
+    "leadNum": 2.5,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Rate of FVC decline gives a measurable endpoint short of mortality."
+  },
+  {
+    "id": "pah",
+    "area": "respiratory",
+    "name": "Pulmonary arterial hypertension",
+    "old": "6-minute walk distance",
+    "neu": "Time to clinical worsening",
+    "etype": "Morbidity/mortality composite",
+    "consortium": {
+      "name": "PAH endpoint / regulatory consensus",
+      "year": 2012
+    },
+    "fda": {
+      "instrument": "Event-driven trial expectations",
+      "label": "Morbidity/mortality composite over 6MWD",
+      "year": 2013.9
+    },
+    "lead": "tightened",
+    "leadNum": 1,
+    "burden": {
+      "cost": 2,
+      "time": 2,
+      "size": 2,
+      "dir": "tighten"
+    },
+    "why": "Counter-case: PAH moved from the short 6MWD endpoint to a harder event-driven composite.",
+    "note": "Raised the bar and enlarged trials, but improved evidence of real clinical benefit."
+  },
+  {
+    "id": "easthma",
+    "area": "respiratory",
+    "name": "Severe eosinophilic asthma",
+    "old": "Symptom control",
+    "neu": "Exacerbation rate + OCS reduction",
+    "etype": "Event + steroid-sparing",
+    "consortium": {
+      "name": "Biologic-asthma endpoint evidence",
+      "year": 2014
+    },
+    "fda": {
+      "instrument": "Approvals (anti-IL5/IL4)",
+      "label": "Exacerbation reduction; oral-steroid sparing",
+      "year": 2015.6
+    },
+    "lead": "established",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Exacerbation and steroid-sparing endpoints, with eosinophil enrichment, define biologic efficacy."
+  },
+  {
+    "id": "cough",
+    "area": "respiratory",
+    "name": "Refractory chronic cough",
+    "old": "Subjective cough",
+    "neu": "Objective 24h cough frequency",
+    "etype": "Objective count endpoint",
+    "consortium": {
+      "name": "Cough-endpoint validation",
+      "year": 2018
+    },
+    "fda": {
+      "instrument": "Endpoint adoption",
+      "label": "Objective cough-frequency reduction",
+      "year": 2022
+    },
+    "lead": "≈4 yr",
+    "leadNum": 4,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "An objective cough-monitoring endpoint replaced subjective measures."
+  },
+  {
+    "id": "bronchiectasis",
+    "area": "respiratory",
+    "name": "Bronchiectasis",
+    "old": "No approved endpoint",
+    "neu": "Pulmonary exacerbation rate",
+    "etype": "Event-rate endpoint",
+    "consortium": {
+      "name": "Bronchiectasis trial-design work",
+      "year": 2018
+    },
+    "fda": {
+      "instrument": "Approval pathway (brensocatib)",
+      "label": "Reduction in exacerbations",
+      "year": 2025
+    },
+    "lead": "≈6 yr",
+    "leadNum": 6,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "An exacerbation-rate endpoint defined efficacy for the first approved therapies."
+  },
+  {
+    "id": "ckd",
+    "area": "nephrology",
+    "name": "Chronic kidney disease",
+    "old": "ESKD / creatinine doubling",
+    "neu": "eGFR slope (+ 30–40% decline)",
+    "etype": "Function surrogate",
+    "consortium": {
+      "name": "NKF–FDA–EMA workshops",
+      "year": 2018
+    },
+    "fda": {
+      "instrument": "Endpoint acceptance",
+      "label": "eGFR-based surrogates for CKD progression",
+      "year": 2020
+    },
+    "lead": "≈2 yr",
+    "leadNum": 2.5,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "eGFR slope lets CKD trials read out in roughly 2–3 years versus waiting for kidney failure."
+  },
+  {
+    "id": "iga",
+    "area": "nephrology",
+    "name": "IgA nephropathy",
+    "old": "eGFR / ESKD",
+    "neu": "Proteinuria (UACR) reduction",
+    "etype": "Biomarker surrogate",
+    "consortium": {
+      "name": "Nephrology proteinuria-surrogate work",
+      "year": 2021
+    },
+    "fda": {
+      "instrument": "Accelerated approvals (sparsentan and after)",
+      "label": "Proteinuria reduction as basis for approval",
+      "year": 2023.2
+    },
+    "lead": "≈2 yr",
+    "leadNum": 2,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Proteinuria reduction enables accelerated approval far earlier than eGFR/ESKD outcomes."
+  },
+  {
+    "id": "adpkd",
+    "area": "nephrology",
+    "name": "Polycystic kidney disease (ADPKD)",
+    "old": "ESKD",
+    "neu": "eGFR slope (+ total kidney volume)",
+    "etype": "Function + imaging",
+    "consortium": {
+      "name": "PKD imaging-biomarker work (CRISP; TKV)",
+      "year": 2015
+    },
+    "fda": {
+      "instrument": "Approval (tolvaptan)",
+      "label": "eGFR decline; TKV as prognostic enrichment",
+      "year": 2018.3
+    },
+    "lead": "≈3 yr",
+    "leadNum": 3,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "eGFR slope with kidney-volume enrichment enabled approval in a slow genetic disease."
+  },
+  {
+    "id": "fsgs",
+    "area": "nephrology",
+    "name": "Focal segmental glomerulosclerosis",
+    "old": "ESKD",
+    "neu": "Proteinuria remission",
+    "etype": "Biomarker surrogate",
+    "consortium": {
+      "name": "Glomerular-disease proteinuria work",
+      "year": 2020
+    },
+    "fda": {
+      "instrument": "Endpoint interest / trials",
+      "label": "Proteinuria reduction as surrogate",
+      "year": 2023
+    },
+    "lead": "≈3 yr",
+    "leadNum": 3,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Proteinuria remission provides an early endpoint in rare glomerular disease."
+  },
+  {
+    "id": "c3g",
+    "area": "nephrology",
+    "name": "C3 glomerulopathy",
+    "old": "ESKD",
+    "neu": "Proteinuria reduction",
+    "etype": "Biomarker surrogate",
+    "consortium": {
+      "name": "Complement-nephropathy endpoint work",
+      "year": 2021
+    },
+    "fda": {
+      "instrument": "Approvals (complement inhibitors)",
+      "label": "Proteinuria reduction",
+      "year": 2025
+    },
+    "lead": "≈4 yr",
+    "leadNum": 4,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Proteinuria endpoints enabled complement-inhibitor approvals in ultra-rare nephropathy."
+  },
+  {
+    "id": "amd",
+    "area": "ophthalmology",
+    "name": "Wet AMD & DME",
+    "old": "Vision-loss outcomes",
+    "neu": "BCVA letters + OCT",
+    "etype": "Vision + imaging",
+    "consortium": {
+      "name": "Retinal-endpoint consensus",
+      "year": 2005
+    },
+    "fda": {
+      "instrument": "Approvals (ranibizumab and after)",
+      "label": "BCVA gain/maintenance with OCT support",
+      "year": 2006.5
+    },
+    "lead": "established",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Standardized acuity letters plus imaging give a well-defined 1-year endpoint."
+  },
+  {
+    "id": "ga",
+    "area": "ophthalmology",
+    "name": "Geographic atrophy (dry AMD)",
+    "old": "Vision loss (BCVA)",
+    "neu": "GA lesion growth rate",
+    "etype": "Anatomic imaging surrogate",
+    "consortium": {
+      "name": "GA imaging-endpoint consortia",
+      "year": 2020
+    },
+    "fda": {
+      "instrument": "Approvals (pegcetacoplan, avacincaptad)",
+      "label": "Slowing of GA lesion growth",
+      "year": 2023.1
+    },
+    "lead": "≈3 yr",
+    "leadNum": 3,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "An anatomic imaging endpoint enabled approval where functional change is too slow.",
+    "note": "Approved on anatomic slowing without demonstrated vision benefit, which remains debated."
+  },
+  {
+    "id": "dr",
+    "area": "ophthalmology",
+    "name": "Diabetic retinopathy",
+    "old": "Vision loss / PDR events",
+    "neu": "DRSS step improvement",
+    "etype": "Imaging severity scale",
+    "consortium": {
+      "name": "Diabetic-retinopathy severity-scale work",
+      "year": 2015
+    },
+    "fda": {
+      "instrument": "Approvals (anti-VEGF DR indication)",
+      "label": "2-step DRSS improvement",
+      "year": 2017.8
+    },
+    "lead": "established",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "A validated imaging severity scale gives an earlier endpoint than vision loss."
+  },
+  {
+    "id": "glaucoma",
+    "area": "ophthalmology",
+    "name": "Glaucoma",
+    "old": "Visual-field loss",
+    "neu": "Intraocular pressure",
+    "etype": "Physiologic surrogate",
+    "consortium": {
+      "name": "Glaucoma IOP-surrogate consensus",
+      "year": 2000
+    },
+    "fda": {
+      "instrument": "Standard registrational endpoint",
+      "label": "IOP lowering",
+      "year": 2002
+    },
+    "lead": "established",
+    "leadNum": 1,
+    "burden": {
+      "cost": 4,
+      "time": 4,
+      "size": 4,
+      "dir": "ease"
+    },
+    "why": "IOP is a long-accepted surrogate enabling short trials versus slow field loss."
+  },
+  {
+    "id": "dry-eye",
+    "area": "ophthalmology",
+    "name": "Dry eye disease",
+    "old": "Symptoms only",
+    "neu": "Signs (staining) + symptoms",
+    "etype": "Composite endpoint",
+    "consortium": {
+      "name": "Dry-eye endpoint standards",
+      "year": 2010
+    },
+    "fda": {
+      "instrument": "Registrational endpoints",
+      "label": "Co-primary sign and symptom",
+      "year": 2014
+    },
+    "lead": "established",
+    "leadNum": 1,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Co-primary sign and symptom endpoints define efficacy in a variable disease."
+  },
+  {
+    "id": "ird",
+    "area": "ophthalmology",
+    "name": "Inherited retinal dystrophy (RPE65)",
+    "old": "Vision decline",
+    "neu": "Functional vision (MLMT)",
+    "etype": "Functional performance endpoint",
+    "consortium": {
+      "name": "Novel functional-vision endpoint development",
+      "year": 2015
+    },
+    "fda": {
+      "instrument": "Approval (voretigene neparvovec)",
+      "label": "Multi-luminance mobility test",
+      "year": 2017.9
+    },
+    "lead": "≈3 yr",
+    "leadNum": 3,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "A novel navigation-based functional endpoint enabled the first retinal gene-therapy approval."
+  },
+  {
+    "id": "mash",
+    "area": "hepgi",
+    "name": "MASH (NASH)",
+    "old": "Cirrhosis / liver outcomes",
+    "neu": "Liver histology (resolution / fibrosis)",
+    "etype": "Histologic surrogate",
+    "consortium": {
+      "name": "NASH histology & noninvasive consortia (LITMUS/NIMBLE)",
+      "year": "2018",
+      "artifact": "Histologic endpoints; noninvasive markers in progress"
+    },
+    "fda": {
+      "instrument": "Accelerated approval (resmetirom)",
+      "label": "NASH resolution / fibrosis improvement on biopsy",
+      "year": 2024.2
+    },
+    "lead": "≈5 yr",
+    "leadNum": 5.5,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Histologic endpoints enabled the first MASH approval; noninvasive markers are the next frontier.",
+    "note": "Biopsy-based endpoints are burdensome; validated noninvasive surrogates would further ease trials.",
+    "scout": [
+      "MASH developers (THR-beta, GLP-1, FGF21)",
+      "Noninvasive liver-fibrosis diagnostics"
+    ]
+  },
+  {
+    "id": "eoe",
+    "area": "hepgi",
+    "name": "Eosinophilic esophagitis",
+    "old": "Symptoms only",
+    "neu": "Peak eosinophil count + PRO",
+    "etype": "Histologic + PRO",
+    "consortium": {
+      "name": "EoE endpoint academic consensus",
+      "year": 2018
+    },
+    "fda": {
+      "instrument": "Approval (dupilumab)",
+      "label": "Histologic remission + symptom improvement",
+      "year": 2022.4
+    },
+    "lead": "≈3 yr",
+    "leadNum": 3,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "A histologic eosinophil endpoint plus PRO gives an objective co-primary path."
+  },
+  {
+    "id": "pbc",
+    "area": "hepgi",
+    "name": "Primary biliary cholangitis",
+    "old": "Transplant-free survival",
+    "neu": "ALP + bilirubin",
+    "etype": "Biochemical surrogate",
+    "consortium": {
+      "name": "Global PBC / UK-PBC biochemical work",
+      "year": 2014
+    },
+    "fda": {
+      "instrument": "Approvals (obeticholic acid; seladelpar)",
+      "label": "ALP/bilirubin response as surrogate",
+      "year": 2016.2
+    },
+    "lead": "≈2 yr",
+    "leadNum": 2,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Biochemical response predicts transplant-free survival, enabling shorter trials."
+  },
+  {
+    "id": "psc",
+    "area": "hepgi",
+    "name": "Primary sclerosing cholangitis",
+    "old": "Transplant-free survival",
+    "neu": "ALP (debated)",
+    "etype": "Biochemical surrogate (unproven)",
+    "consortium": {
+      "name": "PSC endpoint efforts",
+      "year": 2018
+    },
+    "fda": {
+      "instrument": "Endpoint development",
+      "label": "ALP explored; not established",
+      "year": 2022
+    },
+    "lead": "hard",
+    "leadNum": 1,
+    "burden": {
+      "cost": 2,
+      "time": 3,
+      "size": 2,
+      "dir": "tighten"
+    },
+    "why": "Counter-case: unlike PBC, an ALP surrogate is not validated in PSC, so trials remain long.",
+    "note": "No approved therapy; endpoint uncertainty is a key barrier."
+  },
+  {
+    "id": "ibs",
+    "area": "hepgi",
+    "name": "Irritable bowel syndrome",
+    "old": "Global assessment",
+    "neu": "Composite responder (pain + stool)",
+    "etype": "PRO composite",
+    "consortium": {
+      "name": "FDA IBS PRO endpoint guidance",
+      "year": 2012
+    },
+    "fda": {
+      "instrument": "Registrational endpoint",
+      "label": "Abdominal-pain + stool-frequency responder",
+      "year": 2015
+    },
+    "lead": "established",
+    "leadNum": 1,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "A defined PRO responder endpoint standardized IBS trials."
+  },
+  {
+    "id": "sbs",
+    "area": "hepgi",
+    "name": "Short bowel syndrome",
+    "old": "Clinical status",
+    "neu": "Parenteral-support reduction",
+    "etype": "Quantitative clinical endpoint",
+    "consortium": {
+      "name": "SBS endpoint development",
+      "year": 2010
+    },
+    "fda": {
+      "instrument": "Approval (teduglutide)",
+      "label": "Reduction in parenteral support volume",
+      "year": 2012.9
+    },
+    "lead": "established",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "A quantitative reduction in parenteral nutrition gives a clear rare-disease endpoint."
+  },
+  {
+    "id": "hemophilia",
+    "area": "heme",
+    "name": "Hemophilia",
+    "old": "Clinical bleeding outcomes",
+    "neu": "Annualized bleeding rate + factor activity",
+    "etype": "Event rate + biomarker",
+    "consortium": {
+      "name": "Hematology bleeding-endpoint consensus",
+      "year": 2010
+    },
+    "fda": {
+      "instrument": "Standard registrational endpoint",
+      "label": "ABR with factor-level support",
+      "year": 2012
+    },
+    "lead": "established",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "ABR plus factor-activity levels give objective, quantifiable endpoints, including for gene therapy."
+  },
+  {
+    "id": "scd",
+    "area": "heme",
+    "name": "Sickle cell disease",
+    "old": "Clinical outcomes",
+    "neu": "VOC rate (+ hemoglobin)",
+    "etype": "Event rate / biomarker",
+    "consortium": {
+      "name": "SCD endpoint academic / FDA work",
+      "year": 2017
+    },
+    "fda": {
+      "instrument": "Approvals (crizanlizumab; voxelotor on Hb)",
+      "label": "VOC-rate and hemoglobin endpoints",
+      "year": 2019.9
+    },
+    "lead": "≈2 yr",
+    "leadNum": 2,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "VOC rate and hemoglobin gave measurable endpoints short of long-term organ outcomes.",
+    "note": "Voxelotor, approved on the hemoglobin surrogate, was later withdrawn (2024) over safety — surrogate approvals can reverse."
+  },
+  {
+    "id": "pnh",
+    "area": "heme",
+    "name": "Paroxysmal nocturnal hemoglobinuria",
+    "old": "Transfusion / clinical",
+    "neu": "LDH + hemoglobin",
+    "etype": "Biomarker endpoints",
+    "consortium": {
+      "name": "Complement / hematology consensus",
+      "year": 2005
+    },
+    "fda": {
+      "instrument": "Approvals (eculizumab and after)",
+      "label": "LDH and hemoglobin / transfusion",
+      "year": 2007.2
+    },
+    "lead": "≈2 yr",
+    "leadNum": 2,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Hemolysis biomarkers give objective endpoints for complement inhibitors."
+  },
+  {
+    "id": "thal",
+    "area": "heme",
+    "name": "Beta-thalassemia",
+    "old": "Clinical outcomes",
+    "neu": "Transfusion independence / reduction",
+    "etype": "Quantitative clinical endpoint",
+    "consortium": {
+      "name": "Thalassemia endpoint work",
+      "year": 2016
+    },
+    "fda": {
+      "instrument": "Approvals (luspatercept; gene therapy)",
+      "label": "Reduced transfusion burden",
+      "year": 2019.9
+    },
+    "lead": "established",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Transfusion burden reduction is a direct, patient-relevant endpoint."
+  },
+  {
+    "id": "itp",
+    "area": "heme",
+    "name": "Immune thrombocytopenia",
+    "old": "Bleeding outcomes",
+    "neu": "Durable platelet response",
+    "etype": "Biomarker response",
+    "consortium": {
+      "name": "ITP response-criteria consensus",
+      "year": 2010
+    },
+    "fda": {
+      "instrument": "Registrational endpoint",
+      "label": "Durable platelet count response",
+      "year": 2012
+    },
+    "lead": "established",
+    "leadNum": 1,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Platelet response gives a fast, objective endpoint."
+  },
+  {
+    "id": "ttp",
+    "area": "heme",
+    "name": "Thrombotic thrombocytopenic purpura",
+    "old": "Clinical outcomes",
+    "neu": "Time to platelet normalization",
+    "etype": "Biomarker response",
+    "consortium": {
+      "name": "TTP trial-design work",
+      "year": 2015
+    },
+    "fda": {
+      "instrument": "Approval (caplacizumab)",
+      "label": "Time to platelet-count response",
+      "year": 2019.1
+    },
+    "lead": "established",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Time to platelet normalization gives an early acute-disease endpoint."
+  },
+  {
+    "id": "ahus",
+    "area": "heme",
+    "name": "Atypical HUS",
+    "old": "Renal / clinical outcomes",
+    "neu": "TMA / hematologic response",
+    "etype": "Composite response",
+    "consortium": {
+      "name": "Complement-TMA endpoint work",
+      "year": 2011
+    },
+    "fda": {
+      "instrument": "Approval (eculizumab and after)",
+      "label": "Complete TMA response",
+      "year": 2013
+    },
+    "lead": "established",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "A TMA-response composite defined efficacy in an ultra-rare disease."
+  },
+  {
+    "id": "hae",
+    "area": "heme",
+    "name": "Hereditary angioedema",
+    "old": "Acute treatment only",
+    "neu": "Attack-rate reduction (prophylaxis)",
+    "etype": "Event-rate endpoint",
+    "consortium": {
+      "name": "HAE prophylaxis endpoint work",
+      "year": 2015
+    },
+    "fda": {
+      "instrument": "Prophylaxis approvals",
+      "label": "Reduction in attack frequency",
+      "year": 2017.6
+    },
+    "lead": "established",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Attack-rate reduction defined the prophylaxis category."
+  },
+  {
+    "id": "aiha",
+    "area": "heme",
+    "name": "Warm autoimmune hemolytic anemia",
+    "old": "Clinical outcomes",
+    "neu": "Hemoglobin response",
+    "etype": "Biomarker response",
+    "consortium": {
+      "name": "AIHA endpoint work",
+      "year": 2018
+    },
+    "fda": {
+      "instrument": "Trials / emerging approvals",
+      "label": "Durable hemoglobin response",
+      "year": 2023
+    },
+    "lead": "≈3 yr",
+    "leadNum": 3,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "A hemoglobin-response endpoint is defining this emerging category."
+  },
+  {
+    "id": "osteo",
+    "area": "raremetab",
+    "name": "Osteoporosis",
+    "old": "Fracture (event)",
+    "neu": "Total hip BMD",
+    "etype": "Imaging surrogate (DXA)",
+    "consortium": {
+      "name": "FNIH / ASBMR — SABRE",
+      "year": "2022",
+      "artifact": "Biomarker qualification plan accepted (52 trials, 160k+ patients)"
+    },
+    "fda": {
+      "instrument": "BQP qualification — first under 21st Century Cures Act",
+      "label": "Total hip BMD change qualified as surrogate for fracture",
+      "year": 2025.95
+    },
+    "later": {
+      "label": "SABRE consortium initiated",
+      "year": 2013,
+      "before": true
+    },
+    "lead": "≈3 yr",
+    "leadNum": 3,
+    "burden": {
+      "cost": 4,
+      "time": 5,
+      "size": 4,
+      "dir": "ease"
+    },
+    "why": "Fracture trials needed 7,705–16,071 patients over years; a BMD readout on DXA is measurable in 12–24 months in a broader population.",
+    "note": "First surrogate qualified under the Cures Act — a template for other indications. Entera Bio (ENTX) tied its EB613 strategy to it within days.",
+    "scout": [
+      "Small-cap osteoporosis / anabolic-bone developers",
+      "Novel-modality bone therapeutics",
+      "DXA / imaging core-lab capacity"
+    ],
+    "cites": [
+      {
+        "t": "FDA qualifies first surrogate endpoint (ASBMR)",
+        "u": "https://www.asbmr.org/about/news-release-detail/fda-qualifies-first-surrogate-endpoint-use-in-oste"
+      },
+      {
+        "t": "FNIH qualification announcement",
+        "u": "https://fnih.org/press-release/fda-qualification-first-surrogate-endpoint-osteoporosis-clinical-trials/"
+      }
+    ]
+  },
+  {
+    "id": "fabry",
+    "area": "raremetab",
+    "name": "Fabry disease",
+    "old": "Renal / cardiac events",
+    "neu": "Plasma lyso-Gb3 + eGFR",
+    "etype": "Biomarker + function",
+    "consortium": {
+      "name": "Lysosomal-disease biomarker work",
+      "year": 2015
+    },
+    "fda": {
+      "instrument": "Approvals (migalastat and after)",
+      "label": "Substrate biomarker with renal measures",
+      "year": 2018.4
+    },
+    "lead": "≈3 yr",
+    "leadNum": 3,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Substrate biomarkers plus organ measures enable trials in an ultra-rare disease."
+  },
+  {
+    "id": "pompe",
+    "area": "raremetab",
+    "name": "Pompe disease",
+    "old": "Survival / ventilation",
+    "neu": "6MWT + FVC",
+    "etype": "Functional endpoints",
+    "consortium": {
+      "name": "Pompe natural-history work",
+      "year": 2012
+    },
+    "fda": {
+      "instrument": "Approvals (ERT and after)",
+      "label": "Walk distance and respiratory function",
+      "year": 2015
+    },
+    "lead": "established",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Functional walk and respiratory endpoints define efficacy in a progressive myopathy."
+  },
+  {
+    "id": "gaucher",
+    "area": "raremetab",
+    "name": "Gaucher disease",
+    "old": "Clinical outcomes",
+    "neu": "Hematologic / organ + biomarker",
+    "etype": "Composite + biomarker",
+    "consortium": {
+      "name": "Gaucher registry / biomarker work",
+      "year": 2010
+    },
+    "fda": {
+      "instrument": "Approvals (ERT / SRT)",
+      "label": "Platelet, hemoglobin, organ volume",
+      "year": 2012
+    },
+    "lead": "established",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Hematologic and organ-volume measures give objective rare-disease endpoints."
+  },
+  {
+    "id": "pku",
+    "area": "raremetab",
+    "name": "Phenylketonuria",
+    "old": "Neurocognitive outcomes",
+    "neu": "Blood phenylalanine",
+    "etype": "Biomarker surrogate",
+    "consortium": {
+      "name": "Metabolic-disease biomarker consensus",
+      "year": 2012
+    },
+    "fda": {
+      "instrument": "Approvals (sapropterin; pegvaliase)",
+      "label": "Blood Phe reduction",
+      "year": 2014
+    },
+    "lead": "established",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Blood Phe is a direct, fast surrogate for a metabolic disease."
+  },
+  {
+    "id": "xlh",
+    "area": "raremetab",
+    "name": "X-linked hypophosphatemia",
+    "old": "Skeletal outcomes",
+    "neu": "Serum phosphate",
+    "etype": "Biomarker surrogate",
+    "consortium": {
+      "name": "XLH endpoint work",
+      "year": 2015
+    },
+    "fda": {
+      "instrument": "Approval (burosumab)",
+      "label": "Serum phosphate normalization",
+      "year": 2018.3
+    },
+    "lead": "≈3 yr",
+    "leadNum": 3,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Serum phosphate gives a direct biomarker endpoint for a genetic phosphate-wasting disease."
+  },
+  {
+    "id": "acromegaly",
+    "area": "raremetab",
+    "name": "Acromegaly",
+    "old": "Long-term morbidity",
+    "neu": "IGF-1 / GH",
+    "etype": "Hormonal surrogate",
+    "consortium": {
+      "name": "Endocrine hormonal-surrogate consensus",
+      "year": 2005
+    },
+    "fda": {
+      "instrument": "Standard registrational endpoint",
+      "label": "IGF-1 and GH normalization",
+      "year": 2007
+    },
+    "lead": "established",
+    "leadNum": 1,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Hormone normalization is an accepted surrogate enabling short endocrine trials."
+  },
+  {
+    "id": "cushings",
+    "area": "raremetab",
+    "name": "Cushing's syndrome",
+    "old": "Long-term morbidity",
+    "neu": "Urinary free cortisol",
+    "etype": "Hormonal surrogate",
+    "consortium": {
+      "name": "Endocrine hormonal-surrogate consensus",
+      "year": 2010
+    },
+    "fda": {
+      "instrument": "Registrational endpoint",
+      "label": "Cortisol normalization",
+      "year": 2012
+    },
+    "lead": "established",
+    "leadNum": 1,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Cortisol normalization gives a direct biomarker endpoint."
+  },
+  {
+    "id": "hattr",
+    "area": "raremetab",
+    "name": "hATTR polyneuropathy",
+    "old": "Clinical progression",
+    "neu": "mNIS+7 (+ serum TTR)",
+    "etype": "Composite + biomarker",
+    "consortium": {
+      "name": "Amyloidosis endpoint consortia",
+      "year": 2015
+    },
+    "fda": {
+      "instrument": "Approval (patisiran)",
+      "label": "Neuropathy composite with TTR-reduction support",
+      "year": 2018.6
+    },
+    "lead": "≈3 yr",
+    "leadNum": 3,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "A neuropathy composite plus target-engagement biomarker enabled rare-disease approvals."
+  },
+  {
+    "id": "endometriosis",
+    "area": "womens",
+    "name": "Endometriosis",
+    "old": "Laparoscopic outcomes",
+    "neu": "Pain responder (dysmenorrhea/NMPP)",
+    "etype": "PRO composite",
+    "consortium": {
+      "name": "Endometriosis PRO endpoint work",
+      "year": 2012
+    },
+    "fda": {
+      "instrument": "Approvals (GnRH antagonists)",
+      "label": "Dysmenorrhea and non-menstrual pelvic pain responder",
+      "year": 2018.6
+    },
+    "lead": "established",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Validated pain PRO responders replaced surgical-outcome endpoints."
+  },
+  {
+    "id": "fibroids",
+    "area": "womens",
+    "name": "Uterine fibroids",
+    "old": "Surgical outcomes",
+    "neu": "Menstrual blood loss",
+    "etype": "Quantitative PRO/objective",
+    "consortium": {
+      "name": "Fibroid endpoint work",
+      "year": 2015
+    },
+    "fda": {
+      "instrument": "Approvals (GnRH antagonists)",
+      "label": "Reduction in menstrual blood loss",
+      "year": 2020.4
+    },
+    "lead": "established",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Quantified menstrual blood loss gives an objective medical-therapy endpoint."
+  },
+  {
+    "id": "vms",
+    "area": "womens",
+    "name": "Menopausal vasomotor symptoms",
+    "old": "Symptom impression",
+    "neu": "Hot-flash frequency & severity",
+    "etype": "PRO count endpoint",
+    "consortium": {
+      "name": "VMS PRO endpoint standards",
+      "year": 2010
+    },
+    "fda": {
+      "instrument": "Approvals (hormonal; fezolinetant)",
+      "label": "Frequency and severity of hot flashes",
+      "year": 2023.4
+    },
+    "lead": "established",
+    "leadNum": 1,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "A standardized hot-flash count gives a clean PRO endpoint."
+  },
+  {
+    "id": "vaccine-titer",
+    "area": "vaccines",
+    "name": "Vaccines (general)",
+    "old": "Clinical efficacy (disease)",
+    "neu": "Immunogenicity (antibody titer)",
+    "etype": "Immunobridging surrogate",
+    "consortium": {
+      "name": "Vaccine correlates-of-protection work",
+      "year": 2005
+    },
+    "fda": {
+      "instrument": "Immunobridging pathways",
+      "label": "Antibody titers as accepted surrogate",
+      "year": 2010
+    },
+    "lead": "established",
+    "leadNum": 1,
+    "burden": {
+      "cost": 4,
+      "time": 4,
+      "size": 4,
+      "dir": "ease"
+    },
+    "why": "Where a correlate of protection exists, immunogenicity replaces large efficacy trials."
+  },
+  {
+    "id": "rsv",
+    "area": "vaccines",
+    "name": "RSV prevention",
+    "old": "Efficacy trials",
+    "neu": "LRTI prevention / immunobridging",
+    "etype": "Clinical + immunobridging",
+    "consortium": {
+      "name": "RSV correlate / prevention work",
+      "year": 2018
+    },
+    "fda": {
+      "instrument": "Approvals (vaccines; nirsevimab)",
+      "label": "LRTI prevention; immunobridging for expansion",
+      "year": 2023.4
+    },
+    "lead": "≈4 yr",
+    "leadNum": 4,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Established efficacy plus immunobridging enables efficient expansion to new populations."
+  },
+  {
+    "id": "cmv-tx",
+    "area": "vaccines",
+    "name": "CMV in transplant",
+    "old": "CMV disease",
+    "neu": "Clinically significant CMV infection",
+    "etype": "Virologic composite",
+    "consortium": {
+      "name": "Transplant-CMV endpoint consensus",
+      "year": 2015
+    },
+    "fda": {
+      "instrument": "Approvals (letermovir; maribavir)",
+      "label": "Clinically significant CMV infection",
+      "year": 2017.8
+    },
+    "lead": "established",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "A composite virologic-clinical endpoint replaced waiting for overt CMV disease."
+  },
+  {
+    "id": "ph1",
+    "area": "raremetab",
+    "name": "Primary hyperoxaluria type 1",
+    "old": "Kidney stones / kidney failure",
+    "neu": "Urinary oxalate reduction",
+    "etype": "Metabolite surrogate",
+    "consortium": {
+      "name": "RNAi biomarker programs",
+      "year": 2018
+    },
+    "fda": {
+      "instrument": "Approvals (lumasiran, nedosiran)",
+      "label": "24-hour urinary oxalate reduction",
+      "year": 2020.9
+    },
+    "lead": "≈3 yr",
+    "leadNum": 3,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Urinary oxalate is a direct substrate readout, replacing years of stone and kidney-failure follow-up."
+  },
+  {
+    "id": "achondro",
+    "area": "raremetab",
+    "name": "Achondroplasia",
+    "old": "Long-term stature & complications",
+    "neu": "Annualized growth velocity",
+    "etype": "Growth surrogate",
+    "consortium": {
+      "name": "Achondroplasia natural-history studies",
+      "year": 2018
+    },
+    "fda": {
+      "instrument": "Approval (vosoritide)",
+      "label": "Change in annualized growth velocity",
+      "year": 2021.9
+    },
+    "lead": "≈3 yr",
+    "leadNum": 3,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Growth velocity reads out within a year versus lifelong stature and complication endpoints."
+  },
+  {
+    "id": "ted",
+    "area": "raremetab",
+    "name": "Thyroid eye disease",
+    "old": "Clinical activity / vision",
+    "neu": "Proptosis reduction (mm)",
+    "etype": "Objective anatomic endpoint",
+    "consortium": {
+      "name": "TED endpoint work",
+      "year": 2016
+    },
+    "fda": {
+      "instrument": "Approval (teprotumumab)",
+      "label": "Proptosis responder rate",
+      "year": 2020.1
+    },
+    "lead": "≈3 yr",
+    "leadNum": 3,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Millimeter proptosis change is an objective, short endpoint versus subjective activity scores."
+  },
+  {
+    "id": "al-amyloid",
+    "area": "raremetab",
+    "name": "AL amyloidosis",
+    "old": "Overall survival",
+    "neu": "Hematologic + cardiac organ response",
+    "etype": "Biomarker composite",
+    "consortium": {
+      "name": "Amyloidosis response criteria (consensus)",
+      "year": 2012
+    },
+    "fda": {
+      "instrument": "Approvals (daratumumab-based)",
+      "label": "Hematologic and organ response",
+      "year": 2021
+    },
+    "lead": "≈2 yr",
+    "leadNum": 2,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Free light-chain and cardiac-biomarker response predict survival far earlier than mortality."
+  },
+  {
+    "id": "ucd",
+    "area": "raremetab",
+    "name": "Urea cycle disorders",
+    "old": "Hyperammonemic crises / outcomes",
+    "neu": "Blood ammonia + glutamine",
+    "etype": "Metabolite surrogate",
+    "consortium": {
+      "name": "Metabolic biomarker consensus",
+      "year": 2010
+    },
+    "fda": {
+      "instrument": "Approvals (glycerol phenylbutyrate)",
+      "label": "Ammonia control",
+      "year": 2013
+    },
+    "lead": "established",
+    "leadNum": 1,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Blood ammonia is a direct, immediate surrogate for hyperammonemic-crisis risk."
+  },
+  {
+    "id": "a1at",
+    "area": "raremetab",
+    "name": "Alpha-1 antitrypsin deficiency",
+    "old": "FEV1 / mortality",
+    "neu": "Serum AAT level + CT lung density",
+    "etype": "Biomarker + imaging",
+    "consortium": {
+      "name": "A1AT augmentation biomarker work",
+      "year": 2010
+    },
+    "fda": {
+      "instrument": "Endpoint acceptance",
+      "label": "Serum AAT; CT densitometry as trial endpoint",
+      "year": 2015
+    },
+    "lead": "established",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Serum level and CT lung density substitute for slow FEV1 decline and mortality."
+  },
+  {
+    "id": "wilson",
+    "area": "raremetab",
+    "name": "Wilson disease",
+    "old": "Hepatic / neurologic outcomes",
+    "neu": "Copper markers (non-ceruloplasmin, urinary)",
+    "etype": "Biomarker surrogate",
+    "consortium": {
+      "name": "Wilson biomarker consensus",
+      "year": 2018
+    },
+    "fda": {
+      "instrument": "Trials / emerging agents",
+      "label": "Copper-balance biomarker endpoints",
+      "year": 2022
+    },
+    "lead": "≈3 yr",
+    "leadNum": 3,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Copper-balance biomarkers give a direct readout versus long organ outcomes."
+  },
+  {
+    "id": "pfic",
+    "area": "raremetab",
+    "name": "PFIC & Alagille cholestasis",
+    "old": "Transplant-free survival",
+    "neu": "Serum bile acids + pruritus",
+    "etype": "Biomarker + PRO",
+    "consortium": {
+      "name": "IBAT-inhibitor endpoint work",
+      "year": 2018
+    },
+    "fda": {
+      "instrument": "Approvals (maralixibat, odevixibat)",
+      "label": "Serum bile acids and itch score",
+      "year": 2021.7
+    },
+    "lead": "≈3 yr",
+    "leadNum": 3,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Bile-acid and itch endpoints read out in months versus transplant-free survival."
+  },
+  {
+    "id": "hpp",
+    "area": "raremetab",
+    "name": "Hypophosphatasia",
+    "old": "Survival / skeletal outcomes",
+    "neu": "Substrate biomarkers + function",
+    "etype": "Biomarker + functional",
+    "consortium": {
+      "name": "HPP natural-history",
+      "year": 2012
+    },
+    "fda": {
+      "instrument": "Approval (asfotase alfa)",
+      "label": "Respiratory/skeletal function; substrate markers",
+      "year": 2015.8
+    },
+    "lead": "established",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Function and TNSALP-substrate markers enable rare-disease trials against natural history."
+  },
+  {
+    "id": "cah",
+    "area": "raremetab",
+    "name": "Congenital adrenal hyperplasia",
+    "old": "Long-term morbidity",
+    "neu": "Androgen (A4 / 17-OHP) control",
+    "etype": "Hormonal surrogate",
+    "consortium": {
+      "name": "CAH endpoint work",
+      "year": 2018
+    },
+    "fda": {
+      "instrument": "Approval (crinecerfont)",
+      "label": "Androgen-biomarker control, steroid reduction",
+      "year": 2024.9
+    },
+    "lead": "≈4 yr",
+    "leadNum": 4,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Hormone-biomarker control plus glucocorticoid-dose reduction gives a short, objective endpoint."
+  },
+  {
+    "id": "ghd",
+    "area": "raremetab",
+    "name": "Growth hormone deficiency",
+    "old": "Long-term growth outcomes",
+    "neu": "Annualized height velocity (+ IGF-1)",
+    "etype": "Growth surrogate",
+    "consortium": {
+      "name": "Pediatric growth endpoint standards",
+      "year": 2005
+    },
+    "fda": {
+      "instrument": "Standard endpoint (incl. long-acting GH)",
+      "label": "Annualized height velocity",
+      "year": 2007
+    },
+    "lead": "established",
+    "leadNum": 1,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Height velocity is an accepted short surrogate for adult-height outcomes."
+  },
+  {
+    "id": "cystinosis",
+    "area": "raremetab",
+    "name": "Cystinosis",
+    "old": "Kidney / organ outcomes",
+    "neu": "Leukocyte cystine level",
+    "etype": "Metabolite surrogate",
+    "consortium": {
+      "name": "Cystinosis biomarker work",
+      "year": 2010
+    },
+    "fda": {
+      "instrument": "Approvals (cysteamine formulations)",
+      "label": "Leukocyte cystine control",
+      "year": 2013
+    },
+    "lead": "established",
+    "leadNum": 1,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Leukocyte cystine is a direct surrogate for cystine-depletion therapy."
+  },
+  {
+    "id": "ret-agnostic",
+    "area": "oncology",
+    "name": "Tissue-agnostic (RET fusion)",
+    "old": "Histology-based",
+    "neu": "ORR (RET-defined)",
+    "etype": "Genomic biomarker",
+    "consortium": {
+      "name": "RET tissue-agnostic evidence",
+      "year": 2020
+    },
+    "fda": {
+      "instrument": "Tissue-agnostic approval (selpercatinib)",
+      "label": "RET fusion tumors on durable ORR",
+      "year": 2022.7
+    },
+    "lead": "≈2 yr",
+    "leadNum": 2,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 4,
+      "dir": "ease"
+    },
+    "why": "A genomic alteration defined a pan-tumor population treatable on response rate."
+  },
+  {
+    "id": "braf-agnostic",
+    "area": "oncology",
+    "name": "Tissue-agnostic (BRAF V600E)",
+    "old": "Histology-based",
+    "neu": "ORR (BRAF-defined)",
+    "etype": "Genomic biomarker",
+    "consortium": {
+      "name": "BRAF tissue-agnostic evidence",
+      "year": 2020
+    },
+    "fda": {
+      "instrument": "Tissue-agnostic approval (dabrafenib + trametinib)",
+      "label": "BRAF V600E tumors on ORR",
+      "year": 2022.5
+    },
+    "lead": "≈2 yr",
+    "leadNum": 2,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 4,
+      "dir": "ease"
+    },
+    "why": "Targeting a shared driver across histologies enabled a basket approval on response rate."
+  },
+  {
+    "id": "cholangio",
+    "area": "oncology",
+    "name": "Cholangiocarcinoma",
+    "old": "Overall survival",
+    "neu": "ORR / PFS (FGFR2, IDH1)",
+    "etype": "Biomarker-selected response",
+    "consortium": {
+      "name": "Biliary-tract targeted evidence",
+      "year": 2018
+    },
+    "fda": {
+      "instrument": "Accelerated approvals (pemigatinib, ivosidenib)",
+      "label": "Durable ORR / PFS in biomarker subsets",
+      "year": 2020.4
+    },
+    "lead": "≈2 yr",
+    "leadNum": 2,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Genomic selection plus response endpoints opened a rare cancer to targeted approvals."
+  },
+  {
+    "id": "pancreatic",
+    "area": "oncology",
+    "name": "Pancreatic cancer",
+    "old": "Overall survival",
+    "neu": "OS retained (surrogates insufficient)",
+    "etype": "Clinical outcome (surrogate rejected)",
+    "consortium": {
+      "name": "Pancreatic endpoint debate",
+      "year": 2010
+    },
+    "fda": {
+      "instrument": "Endpoint expectations",
+      "label": "OS remains; ORR/PFS not accepted as approval basis",
+      "year": 2014
+    },
+    "lead": "hard",
+    "leadNum": 1,
+    "burden": {
+      "cost": 1,
+      "time": 1,
+      "size": 1,
+      "dir": "tighten"
+    },
+    "why": "Counter-case: response and PFS have repeatedly failed to predict survival, so trials stay large and long.",
+    "note": "One of oncology's hardest spaces — many surrogate-based bets have not translated into survival gains."
+  },
+  {
+    "id": "pv",
+    "area": "hemonc",
+    "name": "Polycythemia vera",
+    "old": "Thrombosis / survival",
+    "neu": "Hematocrit control (+ spleen/symptoms)",
+    "etype": "Hematologic endpoint",
+    "consortium": {
+      "name": "MPN response criteria",
+      "year": 2013
+    },
+    "fda": {
+      "instrument": "Approvals (ropeginterferon; rusfertide)",
+      "label": "Hematocrit control without phlebotomy",
+      "year": 2021.9
+    },
+    "lead": "≈2 yr",
+    "leadNum": 2,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Hematocrit control is an objective, short endpoint versus long thrombosis and survival outcomes."
+  },
+  {
+    "id": "ctcl",
+    "area": "hemonc",
+    "name": "Cutaneous T-cell lymphoma",
+    "old": "Survival / progression",
+    "neu": "Skin response (mSWAT) / ORR",
+    "etype": "Response endpoint",
+    "consortium": {
+      "name": "CTCL response consensus",
+      "year": 2011
+    },
+    "fda": {
+      "instrument": "Approvals (mogamulizumab and others)",
+      "label": "Objective global/skin response",
+      "year": 2018.5
+    },
+    "lead": "established",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "A quantified skin-tumor response gives an earlier read than survival in an indolent lymphoma."
+  },
+  {
+    "id": "sysmasto",
+    "area": "hemonc",
+    "name": "Systemic mastocytosis",
+    "old": "Survival / organ damage",
+    "neu": "Serum tryptase + response criteria",
+    "etype": "Biomarker + response",
+    "consortium": {
+      "name": "Mastocytosis response consensus",
+      "year": 2016
+    },
+    "fda": {
+      "instrument": "Approvals (avapritinib and others)",
+      "label": "Response criteria including tryptase",
+      "year": 2021
+    },
+    "lead": "≈2 yr",
+    "leadNum": 2,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "A KIT-driven biomarker and formal response criteria enabled targeted approvals."
+  },
+  {
+    "id": "aav",
+    "area": "immunology",
+    "name": "ANCA-associated vasculitis",
+    "old": "Clinical relapse",
+    "neu": "Sustained remission (BVAS) + steroid-sparing",
+    "etype": "Composite steroid-sparing",
+    "consortium": {
+      "name": "Vasculitis endpoint consensus",
+      "year": 2015
+    },
+    "fda": {
+      "instrument": "Approval (avacopan)",
+      "label": "Sustained remission, glucocorticoid reduction",
+      "year": 2021.8
+    },
+    "lead": "≈3 yr",
+    "leadNum": 3,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "A remission-plus-steroid-sparing composite gives a defined, patient-relevant endpoint."
+  },
+  {
+    "id": "crswnp",
+    "area": "immunology",
+    "name": "Chronic rhinosinusitis w/ nasal polyps",
+    "old": "Clinical / repeat surgery",
+    "neu": "Nasal polyp score + symptoms",
+    "etype": "Composite endpoint",
+    "consortium": {
+      "name": "CRSwNP endpoint work",
+      "year": 2016
+    },
+    "fda": {
+      "instrument": "Approvals (dupilumab and others)",
+      "label": "Nasal polyp score and congestion",
+      "year": 2019.4
+    },
+    "lead": "established",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Endoscopic polyp score plus a symptom PRO gives a clear co-primary endpoint."
+  },
+  {
+    "id": "celiac",
+    "area": "immunology",
+    "name": "Celiac disease",
+    "old": "Symptoms",
+    "neu": "Villous-atrophy histology + symptoms",
+    "etype": "Histologic (harder)",
+    "consortium": {
+      "name": "Celiac endpoint debate",
+      "year": 2018
+    },
+    "fda": {
+      "instrument": "Endpoint development",
+      "label": "Intestinal histology as a demanding co-primary",
+      "year": 2022
+    },
+    "lead": "hard",
+    "leadNum": 1,
+    "burden": {
+      "cost": 2,
+      "time": 2,
+      "size": 2,
+      "dir": "tighten"
+    },
+    "why": "Counter-case: moving to intestinal histology raised the bar; no drug is approved yet.",
+    "note": "Histologic endpoints are stringent and variable — a key reason celiac drug development has struggled."
+  },
+  {
+    "id": "dee",
+    "area": "neuro",
+    "name": "Dravet / Lennox-Gastaut",
+    "old": "Clinical impression",
+    "neu": "Seizure-frequency reduction",
+    "etype": "Event-count endpoint",
+    "consortium": {
+      "name": "DEE trial-design consensus",
+      "year": 2016
+    },
+    "fda": {
+      "instrument": "Approvals (cannabidiol, fenfluramine)",
+      "label": "Convulsive / drop-seizure frequency",
+      "year": 2018.5
+    },
+    "lead": "established",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Countable seizure endpoints gave rare epileptic encephalopathies a tractable trial design."
+  },
+  {
+    "id": "cidp",
+    "area": "neuro",
+    "name": "CIDP",
+    "old": "Long-term disability",
+    "neu": "INCAT disability + grip strength",
+    "etype": "Functional endpoint",
+    "consortium": {
+      "name": "Neuromuscular endpoint consensus",
+      "year": 2015
+    },
+    "fda": {
+      "instrument": "Approvals (efgartigimod, IVIg)",
+      "label": "Disability response / relapse prevention",
+      "year": 2021
+    },
+    "lead": "established",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Validated disability and grip endpoints standardized trials in an immune neuropathy."
+  },
+  {
+    "id": "membranous",
+    "area": "nephrology",
+    "name": "Membranous nephropathy",
+    "old": "eGFR / ESKD",
+    "neu": "anti-PLA2R + proteinuria",
+    "etype": "Biomarker + proteinuria",
+    "consortium": {
+      "name": "PLA2R biomarker work",
+      "year": 2018
+    },
+    "fda": {
+      "instrument": "Trials / endpoint use",
+      "label": "Immunologic and proteinuric response",
+      "year": 2021
+    },
+    "lead": "≈3 yr",
+    "leadNum": 3,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "An autoantibody biomarker plus proteinuria reads out far earlier than kidney failure."
+  },
+  {
+    "id": "anemia-ckd",
+    "area": "nephrology",
+    "name": "Anemia of CKD",
+    "old": "Transfusion / outcomes",
+    "neu": "Hemoglobin",
+    "etype": "Biomarker endpoint",
+    "consortium": {
+      "name": "Renal-anemia endpoint standards",
+      "year": 2010
+    },
+    "fda": {
+      "instrument": "Approvals (ESAs; HIF-PHIs)",
+      "label": "Hemoglobin response",
+      "year": 2019
+    },
+    "lead": "established",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 3,
+      "time": 4,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Hemoglobin is a direct, short endpoint, though cardiovascular-safety data are required.",
+    "note": "Hb-based approvals require CV-safety follow-up — a surrogate with an important safety caveat."
+  },
+  {
+    "id": "cad",
+    "area": "heme",
+    "name": "Cold agglutinin disease",
+    "old": "Clinical / transfusion",
+    "neu": "Hemoglobin + transfusion avoidance",
+    "etype": "Biomarker response",
+    "consortium": {
+      "name": "Complement-hemolysis endpoint work",
+      "year": 2018
+    },
+    "fda": {
+      "instrument": "Approval (sutimlimab)",
+      "label": "Hemoglobin response, transfusion avoidance",
+      "year": 2022.1
+    },
+    "lead": "≈3 yr",
+    "leadNum": 3,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "Hemoglobin response gives an objective endpoint for a rare hemolytic anemia."
+  },
+  {
+    "id": "nk",
+    "area": "ophthalmology",
+    "name": "Neurotrophic keratitis",
+    "old": "Vision / clinical",
+    "neu": "Complete corneal healing",
+    "etype": "Anatomic healing endpoint",
+    "consortium": {
+      "name": "Corneal endpoint work",
+      "year": 2015
+    },
+    "fda": {
+      "instrument": "Approval (cenegermin)",
+      "label": "Complete corneal healing",
+      "year": 2018.7
+    },
+    "lead": "established",
+    "leadNum": 1.5,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "An objective corneal-healing endpoint enabled a rare ocular-surface approval."
+  },
+  {
+    "id": "sepsis",
+    "area": "infectious",
+    "name": "Sepsis",
+    "old": "28-day mortality",
+    "neu": "Mortality retained (surrogates failed)",
+    "etype": "Clinical outcome (surrogate rejected)",
+    "consortium": {
+      "name": "Sepsis endpoint debate",
+      "year": 2010
+    },
+    "fda": {
+      "instrument": "Endpoint expectations",
+      "label": "Mortality remains; biomarker surrogates not accepted",
+      "year": 2015
+    },
+    "lead": "hard",
+    "leadNum": 1,
+    "burden": {
+      "cost": 1,
+      "time": 1,
+      "size": 1,
+      "dir": "tighten"
+    },
+    "why": "Counter-case: decades of biomarker and composite endpoints have failed to replace mortality.",
+    "note": "A graveyard of failed trials; endpoint choice and patient heterogeneity keep the bar at mortality."
+  },
+  {
+    "id": "hepatic-enceph",
+    "area": "hepgi",
+    "name": "Hepatic encephalopathy",
+    "old": "Clinical outcomes",
+    "neu": "Recurrence / hospitalization",
+    "etype": "Event endpoint",
+    "consortium": {
+      "name": "HE endpoint work",
+      "year": 2010
+    },
+    "fda": {
+      "instrument": "Approval (rifaximin)",
+      "label": "Reduction in HE recurrence",
+      "year": 2010.2
+    },
+    "lead": "established",
+    "leadNum": 1,
+    "burden": {
+      "cost": 3,
+      "time": 3,
+      "size": 3,
+      "dir": "ease"
+    },
+    "why": "A recurrence-prevention endpoint defined maintenance therapy."
+  }
+]

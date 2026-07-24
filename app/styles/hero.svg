@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 640" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Flat illustration: searching drug-development data for opportunities">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ECEEE8"/>
+      <stop offset="1" stop-color="#EDEFEA"/>
+    </linearGradient>
+    <radialGradient id="tealGlow" cx="80%" cy="30%" r="55%">
+      <stop offset="0" stop-color="#1E7566" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#1E7566" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fadeLeft" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.52" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.66" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="1"/>
+    </linearGradient>
+    <mask id="rightFade"><rect x="0" y="0" width="1600" height="640" fill="url(#fadeLeft)"/></mask>
+  </defs>
+
+  <!-- base washes (very light) -->
+  <rect width="1600" height="640" fill="url(#paper)"/>
+  <rect width="1600" height="640" fill="url(#tealGlow)"/>
+
+  <!-- cartoon scene, right-weighted, faded away from the headline -->
+  <g mask="url(#rightFade)" stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- soft background blobs -->
+    <ellipse cx="1370" cy="300" rx="285" ry="250" fill="#D3E1DB"/>
+    <circle cx="1180" cy="460" r="120" fill="#EBDFBE"/>
+    <circle cx="1520" cy="470" r="70" fill="#E4EEE9"/>
+
+    <!-- floating molecule (top right) -->
+    <g stroke="#7FB0A6" stroke-width="6" fill="#BFD9D2">
+      <line x1="1476" y1="150" x2="1536" y2="120"/>
+      <line x1="1476" y1="150" x2="1512" y2="210"/>
+      <line x1="1536" y1="120" x2="1512" y2="210"/>
+      <circle cx="1476" cy="150" r="17"/>
+      <circle cx="1536" cy="120" r="14"/>
+      <circle cx="1512" cy="210" r="12"/>
+    </g>
+
+    <!-- data card being examined: rising bars + trend -->
+    <g>
+      <rect x="1214" y="196" width="196" height="150" rx="16" fill="#FBFCFA" stroke="#A9CCC3" stroke-width="5"/>
+      <rect x="1240" y="286" width="22" height="42" rx="4" fill="#BFD9D2"/>
+      <rect x="1276" y="262" width="22" height="66" rx="4" fill="#A9CCC3"/>
+      <rect x="1312" y="234" width="22" height="94" rx="4" fill="#7FB0A6"/>
+      <rect x="1348" y="216" width="22" height="112" rx="4" fill="#3F8D7E"/>
+      <polyline points="1244,268 1288,246 1328,224 1372,208" fill="none" stroke="#C9A24B" stroke-width="5"/>
+      <circle cx="1372" cy="208" r="7" fill="#C9A24B"/>
+    </g>
+
+    <!-- magnifying glass over the card (the "search") -->
+    <g>
+      <line x1="1360" y1="360" x2="1452" y2="452" stroke="#2A5F55" stroke-width="26"/>
+      <circle cx="1300" cy="300" r="104" fill="#FBFCFA" fill-opacity="0.35" stroke="#1E7566" stroke-width="16"/>
+      <circle cx="1300" cy="300" r="104" fill="none" stroke="#FBFCFA" stroke-width="4"/>
+      <path d="M1250 300 a50 50 0 0 1 50 -50" fill="none" stroke="#BFD9D2" stroke-width="9"/>
+    </g>
+
+    <!-- capsule pill (lower left of cluster) -->
+    <g transform="rotate(-24 1210 452)">
+      <rect x="1150" y="430" width="120" height="46" rx="23" fill="#FBFCFA" stroke="#C9A24B" stroke-width="5"/>
+      <path d="M1150 453 h60 v23 h-37 a23 23 0 0 1 -23 -23 z" fill="#E3CE97"/>
+      <line x1="1210" y1="430" x2="1210" y2="476" stroke="#C9A24B" stroke-width="5"/>
+    </g>
+
+    <!-- little sparkle dots -->
+    <g fill="#C9A24B">
+      <circle cx="1150" cy="180" r="6"/>
+      <circle cx="1560" cy="300" r="7"/>
+      <circle cx="1250" cy="510" r="6"/>
+    </g>
+    <g fill="#7FB0A6">
+      <circle cx="1120" cy="330" r="5"/>
+      <circle cx="1470" cy="430" r="6"/>
+    </g>
+  </g>
+</svg>

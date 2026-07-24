@@ -1,0 +1,77 @@
+{
+  "pulled": "2026-07",
+  "source": "ClinicalTrials.gov API v2",
+  "note": "n = interventional trials recruiting at the listed phase for the condition (a pivotal-stage competitive-density read). The endpoint-specific live list is the deep link built from cond + term. Snapshot counts drift; the link is always current.",
+  "trials": {
+    "mrd": {
+      "cond": "multiple myeloma", "term": "minimal residual disease", "phase": "PHASE3", "phaseLabel": "Phase 3", "n": 57,
+      "examples": [
+        {"nct": "NCT06679101", "t": "Belantamab mafodotin + Rd vs DRd in transplant-ineligible NDMM", "sp": "GlaxoSmithKline", "ph": "Phase 3", "enr": 520},
+        {"nct": "NCT06216158", "t": "Iberdomide ± isatuximab maintenance post-ASCT in NDMM", "sp": "Univ. Heidelberg", "ph": "Phase 3", "enr": 411},
+        {"nct": "NCT05561387", "t": "Three-drug induction + maintenance in frail/intermediate-fit NDMM", "sp": "SWOG Cancer Research Network", "ph": "Phase 3", "enr": 510}
+      ]
+    },
+    "cll": {
+      "cond": "chronic lymphocytic leukemia", "term": "minimal residual disease", "phase": "PHASE3", "phaseLabel": "Phase 3", "n": 20,
+      "examples": [
+        {"nct": "NCT06319456", "t": "Lisaftoclax + acalabrutinib vs immunochemo, 1L CLL/SLL (GLORA-2)", "sp": "Ascentage Pharma", "ph": "Phase 3", "enr": 344},
+        {"nct": "NCT07277231", "t": "Sonrotoclax + zanubrutinib vs venetoclax + acalabrutinib, untreated CLL", "sp": "BeOne Medicines", "ph": "Phase 3", "enr": 500},
+        {"nct": "NCT07321652", "t": "Fixed-duration vs continuous zanubrutinib-based therapy, older CLL/SLL", "sp": "Alliance for Clinical Trials in Oncology", "ph": "Phase 3", "enr": 466}
+      ]
+    },
+    "mf": {
+      "cond": "myelofibrosis", "term": "spleen volume", "phase": "PHASE3", "phaseLabel": "Phase 3", "n": 7,
+      "examples": [
+        {"nct": "NCT07357727", "t": "Pelabresib + ruxolitinib vs placebo + ruxolitinib, JAKi-naive MF", "sp": "Novartis", "ph": "Phase 3", "enr": 460},
+        {"nct": "NCT06351631", "t": "Bomedemstat extension study in MPN incl. myelofibrosis", "sp": "Merck Sharp & Dohme", "ph": "Phase 3", "enr": 400}
+      ]
+    },
+    "mfs": {
+      "cond": "prostate cancer", "term": "metastasis-free survival", "phase": "PHASE3", "phaseLabel": "Phase 3", "n": 100,
+      "examples": [
+        {"nct": "NCT06592924", "t": "Docetaxel added to ARPI in mCSPC with suboptimal PSA response", "sp": "Canadian Cancer Trials Group", "ph": "Phase 3", "enr": 830},
+        {"nct": "NCT05381103", "t": "PSMA-PET to guide prostatectomy", "sp": "Five Eleven Pharma", "ph": "Phase 2/3", "enr": 288}
+      ]
+    },
+    "pcr": {
+      "cond": "breast cancer", "term": "pathologic complete response", "phase": "PHASE3", "phaseLabel": "Phase 3", "n": 208,
+      "examples": [
+        {"nct": "NCT07377643", "t": "IBI354 ± pertuzumab vs taxane + trastuzumab + pertuzumab, 1L HER2+ MBC", "sp": "Innovent Biopharmaceutical", "ph": "Phase 3", "enr": 540}
+      ]
+    },
+    "alz": {
+      "cond": "Alzheimer disease", "term": "amyloid PET", "phase": "PHASE3", "phaseLabel": "Phase 3", "n": 43,
+      "examples": [
+        {"nct": "NCT06585787", "t": "KarXT for psychosis associated with Alzheimer's disease", "sp": "Karuna Therapeutics (BMS)", "ph": "Phase 3", "enr": 406},
+        {"nct": "NCT07142954", "t": "ANCHOR-AD: p-tau217 longitudinal biomarker & outcomes study", "sp": "Eli Lilly", "ph": "Phase 3", "enr": 3400}
+      ]
+    },
+    "als": {
+      "cond": "amyotrophic lateral sclerosis", "term": "neurofilament", "phase": "PHASE2|PHASE3", "phaseLabel": "Phase 2–3", "n": 26,
+      "examples": [
+        {"nct": "NCT06726577", "t": "TP04HN106 vs saline in ALS", "sp": "Talengen Institute of Life Sciences", "ph": "Phase 1/2", "enr": 60},
+        {"nct": "NCT06598202", "t": "Intranasal small extracellular vesicles in ALS", "sp": "Xuanwu Hospital, Beijing", "ph": "Phase 1/2", "enr": 38}
+      ]
+    },
+    "sma": {
+      "cond": "spinal muscular atrophy", "term": "motor milestones", "phase": "PHASE2|PHASE3", "phaseLabel": "Phase 2–3", "n": 18,
+      "examples": [
+        {"nct": "NCT07047144", "t": "Apitegromab in children <2 years old with SMA", "sp": "Scholar Rock", "ph": "Phase 2", "enr": 52}
+      ]
+    },
+    "mg": {
+      "cond": "myasthenia gravis", "term": "MG-ADL", "phase": "PHASE3", "phaseLabel": "Phase 3", "n": 23,
+      "examples": [
+        {"nct": "NCT06193889", "t": "KYV-101 CD19 CAR-T vs standard immunosuppression, generalized MG (KYSA-6)", "sp": "Kyverna Therapeutics", "ph": "Phase 2/3", "enr": 66},
+        {"nct": "NCT05868837", "t": "Rituximab in AChR-antibody positive generalized MG", "sp": "Fondazione Policlinico Gemelli", "ph": "Phase 3", "enr": 40}
+      ]
+    },
+    "migraine": {
+      "cond": "migraine", "term": "monthly migraine days", "phase": "PHASE3", "phaseLabel": "Phase 3", "n": 21,
+      "examples": [
+        {"nct": "NCT06810505", "t": "Atogepant for preventive treatment of chronic migraine (ages 12–17)", "sp": "AbbVie", "ph": "Phase 3", "enr": 420},
+        {"nct": "NCT06641466", "t": "Rimegepant intermittent prevention of menstrual migraine", "sp": "Pfizer", "ph": "Phase 3", "enr": 723}
+      ]
+    }
+  }
+}

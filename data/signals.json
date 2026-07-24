@@ -1,0 +1,242 @@
+[
+  {
+    "id": "ctdna-solid",
+    "title": "ctDNA as an early endpoint across solid tumors",
+    "area": "oncology",
+    "stage": 3,
+    "change": "OS / DFS to on-treatment ctDNA dynamics, extending into metastatic settings",
+    "latest": {
+      "label": "ctMoniTR links ctDNA decline to OS in advanced NSCLC; trial-level meta-analyses underway",
+      "date": "2025"
+    },
+    "sowhat": "If ctDNA anchors metastatic trials, solid-tumor pivotal studies get dramatically shorter — a re-rating for developers and liquid-biopsy diagnostics.",
+    "scout": "Liquid-biopsy diagnostics; solid-tumor developers designing ctDNA-endpoint trials",
+    "link": "https://friendsofcancerresearch.org/ctdna/",
+    "crowd": "Crowded",
+    "buildwhy": "Liquid-biopsy diagnostics is a race and solid tumors are saturated; edge is a differentiated assay or a tumor type others skip."
+  },
+  {
+    "id": "airecist",
+    "title": "AI-assisted tumor response assessment (ai.RECIST)",
+    "area": "oncology",
+    "stage": 2,
+    "change": "Investigator-read RECIST to automated / AI-assisted response measurement",
+    "latest": {
+      "label": "Friends of Cancer Research ai.RECIST project generating validation evidence",
+      "date": "2025-26"
+    },
+    "sowhat": "Automating response read-outs cuts cost and variability across every oncology trial — an infrastructure play (AI imaging) more than a drug play.",
+    "scout": "AI radiology / imaging-analytics vendors; imaging CROs",
+    "link": "https://friendsofcancerresearch.org/early-endpoints-portfolio/",
+    "crowd": "Open",
+    "buildwhy": "Few players in automated response assessment — a niche infrastructure opening."
+  },
+  {
+    "id": "interim-os",
+    "title": "Frameworks for interpreting immature overall-survival data",
+    "area": "oncology",
+    "stage": 2,
+    "change": "Waiting for mature OS to decision frameworks for immature / interim OS reads",
+    "latest": {
+      "label": "FoCR launched next-phase effort building simulation tools for immature OS",
+      "date": "2025"
+    },
+    "sowhat": "Clearer rules for immature OS let accelerated-approval assets convert faster — de-risks late-stage oncology timelines.",
+    "scout": "Oncology developers with accelerated-approval assets; biostatistics / CRO partners",
+    "link": "https://friendsofcancerresearch.org/press-releases/",
+    "crowd": "Moderate",
+    "buildwhy": "Methodology more than a product space; benefits existing developers more than new entrants."
+  },
+  {
+    "id": "mrd-heme",
+    "title": "MRD expansion across hematologic malignancies",
+    "area": "hemonc",
+    "stage": 3,
+    "change": "PFS / OS to MRD beyond myeloma (CLL, AML; established in ALL)",
+    "latest": {
+      "label": "Myeloma MRD ODAC (2024) + draft guidance (2026) set precedent for broader heme use",
+      "date": "2024-26"
+    },
+    "sowhat": "MRD spreading beyond myeloma means faster pivotal trials across CLL and AML — favors MRD diagnostics and heme developers who design for it now.",
+    "scout": "MRD assay platforms; heme developers in CLL/AML pivotal design",
+    "link": "https://www.onclive.com/view/fda-s-odac-recognizes-mrd-as-an-accepted-end-point-for-accelerated-approval-in-multiple-myeloma",
+    "crowd": "Moderate",
+    "buildwhy": "Heme therapeutics are crowded, but MRD-native trial design and assays still have room."
+  },
+  {
+    "id": "ptau",
+    "title": "Blood-based Alzheimer's biomarkers (p-tau217)",
+    "area": "neuro",
+    "stage": 3,
+    "change": "Amyloid PET / CSF to blood p-tau217 for enrichment and potentially efficacy",
+    "latest": {
+      "label": "Plasma assays advancing fast; first FDA-cleared blood test (2025); endpoint use under study",
+      "date": "2024-25"
+    },
+    "sowhat": "A blood test replacing PET/CSF slashes AD trial screening cost and could become an efficacy readout — large upside for diagnostics and disease-modifying developers.",
+    "scout": "Blood-biomarker diagnostics; Alzheimer's disease-modifying developers",
+    "link": "https://www.neurology.org/doi/10.1212/WNL.0000000000214441",
+    "crowd": "Crowded",
+    "buildwhy": "Several blood tests already cleared; differentiate on accuracy, cost, or monitoring use."
+  },
+  {
+    "id": "parkinson-biomarker",
+    "title": "Parkinson's disease-modification biomarkers (aSyn seed assays)",
+    "area": "neuro",
+    "stage": 2,
+    "change": "Symptomatic UPDRS to biological staging / seed-amplification assays (NSD-ISS)",
+    "latest": {
+      "label": "FDA letter of support for alpha-synuclein SAA; NSD-ISS biological staging gaining traction",
+      "date": "2024-26"
+    },
+    "sowhat": "Biological staging could finally make PD disease-modification trials tractable — early-mover advantage for alpha-synuclein programs and SAA diagnostics.",
+    "scout": "Neuro-biomarker platforms; disease-modifying PD developers",
+    "link": "https://www.neurologylive.com/view/fda-supports-alpha-synuclein-seed-amplification-assay-biomarker-clinical-trials-pd",
+    "crowd": "Open",
+    "buildwhy": "No disease-modifying PD approvals yet — high opportunity if you hold a real DM asset or SAA-enabled design."
+  },
+  {
+    "id": "mash-ni",
+    "title": "Noninvasive MASH endpoints replacing biopsy",
+    "area": "hepgi",
+    "stage": 2,
+    "change": "Liver-biopsy histology to noninvasive imaging / blood fibrosis markers (LITMUS, NIMBLE)",
+    "latest": {
+      "label": "FNIH NIMBLE Stage 2 running prospective validation toward FDA biomarker qualification",
+      "date": "2024-26"
+    },
+    "sowhat": "Noninvasive markers replacing biopsy would remove the biggest MASH trial bottleneck — expanding the pool of developers who can run pivotal studies.",
+    "scout": "Noninvasive liver-fibrosis diagnostics; MASH therapeutic developers",
+    "link": "https://fnih.org/our-programs/non-invasive-biomarkers-of-metabolic-liver-disease-nimble/",
+    "crowd": "Moderate",
+    "buildwhy": "MASH therapeutics are crowded post-resmetirom; noninvasive diagnostics and niche fibrosis stages are more open."
+  },
+  {
+    "id": "lpa",
+    "title": "Lp(a) lowering as a cardiovascular endpoint",
+    "area": "cardiometabolic",
+    "stage": 3,
+    "change": "MACE outcome trials to Lp(a) reduction as a potential efficacy surrogate",
+    "latest": {
+      "label": "Lp(a)HORIZON (pelacarsen, n=8,323) — first Lp(a)-lowering outcomes trial; topline expected soon",
+      "date": "2025-26"
+    },
+    "sowhat": "If HORIZON validates Lp(a) lowering, a biomarker surrogate could follow — turning multi-year outcome trials into short trials for a large untreated population.",
+    "scout": "Lp(a)-targeting developers (siRNA, ASO, oral); lipid diagnostics",
+    "link": "https://ir.ionis.com/news-releases/news-release-details/ionis-announces-enrollment-completion-phase-3-lpa-horizon",
+    "crowd": "Crowded",
+    "buildwhy": "Four large players are racing; a new entrant needs a modality or dosing edge."
+  },
+  {
+    "id": "egfr",
+    "title": "eGFR slope adoption expanding across kidney disease",
+    "area": "nephrology",
+    "stage": 4,
+    "change": "ESKD events to eGFR slope and proteinuria across CKD, IgAN, and rare glomerular diseases",
+    "latest": {
+      "label": "NKF-FDA-EMA workshops established the endpoints; a wave of proteinuria-based approvals followed",
+      "date": "2020-24"
+    },
+    "sowhat": "eGFR-slope acceptance already opened rare-kidney disease; more proteinuria-based approvals are coming — a fast-moving lane worth screening for remaining whitespace.",
+    "scout": "Rare-glomerular and CKD developers; renal-biomarker vendors",
+    "link": "https://www.kidney.org/nkf-fda-ema-workshop",
+    "crowd": "Moderate",
+    "buildwhy": "Rare-glomerular indications are filling fast; pick an under-served genotype."
+  },
+  {
+    "id": "dht",
+    "title": "Digital & wearable endpoints (FDA DHT framework)",
+    "area": "neuro",
+    "stage": 2,
+    "change": "Clinic-based rating scales to continuous digital / wearable-derived measures",
+    "latest": {
+      "label": "FDA digital-health framework advancing; validation across neuro and cardiometabolic",
+      "date": "2024-26"
+    },
+    "sowhat": "Wearable endpoints could shorten and de-bias neuro and cardiometabolic trials — an enabling-tech tailwind cutting across many indications.",
+    "scout": "Digital-health / wearable-sensor vendors; developers embedding DHT endpoints",
+    "link": "https://www.fda.gov/medical-devices/digital-health-center-excellence",
+    "crowd": "Open",
+    "buildwhy": "Digital-endpoint infrastructure is early — an enabling-tech opening across indications."
+  },
+  {
+    "id": "pbc-surrogate",
+    "title": "Biochemical surrogates in cholestatic liver disease",
+    "area": "hepgi",
+    "stage": 4,
+    "change": "Transplant-free survival to ALP/bilirubin response (validated in PBC; contested in PSC)",
+    "latest": {
+      "label": "PBC biochemical surrogate well established; PSC remains an open endpoint problem",
+      "date": "2016-25"
+    },
+    "sowhat": "ALP works as a surrogate in PBC but not PSC — PSC stays an open endpoint problem, i.e. a high-risk, high-reward whitespace for whoever cracks the endpoint.",
+    "scout": "Cholestatic-liver developers; PSC programs betting on a future endpoint",
+    "link": "https://www.fda.gov/drugs/development-resources/surrogate-endpoint-resources-drug-and-biologic-development",
+    "crowd": "Open",
+    "buildwhy": "PSC has no approved therapy and no validated endpoint — high-risk, high-reward whitespace."
+  },
+  {
+    "id": "osteo-bmd",
+    "title": "Total hip BMD qualified as osteoporosis surrogate",
+    "area": "raremetab",
+    "stage": 4,
+    "change": "Fracture (event) to total hip BMD change — first Cures Act surrogate; template for other indications",
+    "latest": {
+      "label": "FDA Biomarker Qualification Program qualified BMD; public-company strategies already realigning",
+      "date": "Dec 2025"
+    },
+    "sowhat": "The template is set — expect surrogate qualifications to spread. Osteoporosis developers already have a cheaper pivotal path, so first-movers benefit.",
+    "scout": "Small-cap osteoporosis developers (e.g., Entera Bio); anabolic-bone plays",
+    "link": "https://fnih.org/press-release/fda-qualification-first-surrogate-endpoint-osteoporosis-clinical-trials/",
+    "crowd": "Open",
+    "buildwhy": "Osteoporosis novel-modality space is relatively uncrowded and the pivotal path just got cheaper."
+  },
+  {
+    "id": "rare-dht",
+    "title": "Wearable digital endpoints in rare neuromuscular disease",
+    "area": "neuro",
+    "stage": 3,
+    "change": "Clinic-based motor scales (6MWT, NSAA) to wearable digital endpoints (stride velocity, SV95C)",
+    "latest": {
+      "label": "EMA qualified SV95C as the first digital primary endpoint (DMD, 2023); under FDA COA review; being extended to other diseases",
+      "date": "2023-26"
+    },
+    "sowhat": "A wearable primary endpoint shortens and de-biases rare neuromuscular trials, and the SV95C template is being pushed into other rare diseases.",
+    "scout": "Digital-health / wearable-sensor platforms; rare neuromuscular developers",
+    "link": "https://www.nature.com/articles/s41598-024-80177-9",
+    "crowd": "Open",
+    "buildwhy": "Digital-endpoint infrastructure for rare disease is early; sensor and DHT-native developers have room as the SV95C template spreads."
+  },
+  {
+    "id": "rdep",
+    "title": "FDA Rare Disease Evidence Principles (RDEP)",
+    "area": "raremetab",
+    "stage": 4,
+    "change": "Multi-trial substantial evidence to a single well-controlled study + confirmatory biomarker / real-world evidence for ultra-rare genetic disease",
+    "latest": {
+      "label": "FDA announced RDEP (Sep 2025): one adequate well-controlled study plus robust confirmatory evidence can support approval; complements the RDEA endpoint pilot",
+      "date": "Sep 2025"
+    },
+    "sowhat": "A structural lowering of the evidence bar for ultra-rare genetic disease — a major tailwind for gene-therapy and rare-disease builders, though the under-1,000-patient cutoff is narrow and reception is mixed.",
+    "scout": "Gene-therapy and genetic-medicine developers in ultra-rare disease; RWE / natural-history data platforms",
+    "link": "https://www.fda.gov/news-events/press-announcements/fda-advances-rare-disease-drug-development-new-evidence-principles",
+    "crowd": "Open",
+    "buildwhy": "Opens ultra-rare genetic indications to smaller, faster programs; whitespace is deep but each disease is tiny (under 1,000 US patients)."
+  },
+  {
+    "id": "nfl-neuro",
+    "title": "Neurofilament (NfL) generalizing across neurodegeneration",
+    "area": "neuro",
+    "stage": 3,
+    "change": "Disease-specific clinical scales to plasma/CSF neurofilament (NfL) — from ALS toward familial FTD and other genetic neurodegeneration",
+    "latest": {
+      "label": "FNIH Biomarkers Consortium LOI to qualify NfL in familial FTD accepted by FDA (2024-25), building on tofersen's NfL-based ALS approval",
+      "date": "2024-25"
+    },
+    "sowhat": "If NfL qualifies as a cross-disease neurodegeneration biomarker, prevention and early-stage trials in genetic neuro disease get far smaller and faster.",
+    "scout": "NfL / neuro-biomarker assay platforms; disease-modifying developers in genetic neurodegeneration",
+    "link": "https://fnih.org/news/fnih-biomarkers-consortium-receives-fda-acceptance-for-letter-of-intent-to-qualify-neurofilament-as-biomarker-of-rare-neurodegenerative-disease/",
+    "crowd": "Open",
+    "buildwhy": "Genetic and prodromal neurodegeneration is opening up as NfL enables at-risk-carrier trials — early ground for DM assets and NfL diagnostics."
+  }
+]
